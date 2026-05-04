@@ -1,0 +1,1419 @@
+accession,sample_id,title,inferred_group,inferred_type2_label,strict_TMS,n_strict_genes_available,strict_signature_completeness,dataset_role
+GSE43696,GSM1068458,Bronchial Epithelial Cells control biological 1070A,control,unknown,0.04199000105221277,3,1.0,discovery
+GSE43696,GSM1068459,Bronchial Epithelial Cells control biological 1325H,control,unknown,-0.6171080019440396,3,1.0,discovery
+GSE43696,GSM1068460,Bronchial Epithelial Cells control biological 1546X,control,unknown,-0.19840683310280494,3,1.0,discovery
+GSE43696,GSM1068461,Bronchial Epithelial Cells control biological 1579M,control,unknown,-0.7664475675040946,3,1.0,discovery
+GSE43696,GSM1068462,Bronchial Epithelial Cells control biological 1619Y,control,unknown,-0.3729963605377573,3,1.0,discovery
+GSE43696,GSM1068463,Bronchial Epithelial Cells control biological 1624R,control,unknown,-0.814781799890742,3,1.0,discovery
+GSE43696,GSM1068464,Bronchial Epithelial Cells control biological 1656E,control,unknown,0.3470544704485677,3,1.0,discovery
+GSE43696,GSM1068465,Bronchial Epithelial Cells control biological 1701J,control,unknown,0.8925696646136808,3,1.0,discovery
+GSE43696,GSM1068466,Bronchial Epithelial Cells control biological 1705R,control,unknown,0.2311597482525007,3,1.0,discovery
+GSE43696,GSM1068467,Bronchial Epithelial Cells control biological 1733W,control,unknown,0.2665407505221638,3,1.0,discovery
+GSE43696,GSM1068468,Bronchial Epithelial Cells control biological 1734Y,control,unknown,-0.517140810034383,3,1.0,discovery
+GSE43696,GSM1068469,Bronchial Epithelial Cells control biological 1818E,control,unknown,-1.3547778755638273,3,1.0,discovery
+GSE43696,GSM1068470,Bronchial Epithelial Cells control biological 1878H,control,unknown,-0.46680433047298586,3,1.0,discovery
+GSE43696,GSM1068471,Bronchial Epithelial Cells control biological 1902T,control,unknown,0.3599647705094813,3,1.0,discovery
+GSE43696,GSM1068472,Bronchial Epithelial Cells control biological 1925F,control,unknown,0.04541813737211183,3,1.0,discovery
+GSE43696,GSM1068473,Bronchial Epithelial Cells control biological 2034B,control,unknown,-0.3021199031541641,3,1.0,discovery
+GSE43696,GSM1068474,Bronchial Epithelial Cells control biological 2052D,control,unknown,-0.29102237371488976,3,1.0,discovery
+GSE43696,GSM1068475,Bronchial Epithelial Cells control biological 2096X,control,unknown,-0.47067862654102904,3,1.0,discovery
+GSE43696,GSM1068476,Bronchial Epithelial Cells control biological 2129M,control,unknown,-1.1287801285631762,3,1.0,discovery
+GSE43696,GSM1068477,Bronchial Epithelial Cells control biological 2170J,control,unknown,-0.6112731050307653,3,1.0,discovery
+GSE43696,GSM1068478,Bronchial Epithelial Cells MMA biological 0168R,mild_moderate_asthma,unknown,0.1519341342544265,3,1.0,discovery
+GSE43696,GSM1068479,Bronchial Epithelial Cells MMA biological 1142Z,mild_moderate_asthma,unknown,-0.08542251724631438,3,1.0,discovery
+GSE43696,GSM1068480,Bronchial Epithelial Cells MMA biological 1397G,mild_moderate_asthma,unknown,0.16892885205039998,3,1.0,discovery
+GSE43696,GSM1068481,Bronchial Epithelial Cells MMA biological 1752A,mild_moderate_asthma,unknown,-0.2953620823322729,3,1.0,discovery
+GSE43696,GSM1068482,Bronchial Epithelial Cells MMA biological 1774K,mild_moderate_asthma,unknown,-1.254420134349644,3,1.0,discovery
+GSE43696,GSM1068483,Bronchial Epithelial Cells MMA biological 1781H,mild_moderate_asthma,unknown,-0.13096904226513573,3,1.0,discovery
+GSE43696,GSM1068484,Bronchial Epithelial Cells MMA biological 1908F,mild_moderate_asthma,unknown,0.872489502384567,3,1.0,discovery
+GSE43696,GSM1068485,Bronchial Epithelial Cells MMA biological 1926H,mild_moderate_asthma,unknown,-1.206798360433436,3,1.0,discovery
+GSE43696,GSM1068486,Bronchial Epithelial Cells MMA biological 1943H,mild_moderate_asthma,unknown,-0.9066131599242562,3,1.0,discovery
+GSE43696,GSM1068487,Bronchial Epithelial Cells MMA biological 2012R,mild_moderate_asthma,unknown,-0.04789176016199132,3,1.0,discovery
+GSE43696,GSM1068488,Bronchial Epithelial Cells MMA biological 2063I,mild_moderate_asthma,unknown,-0.6187386862634802,3,1.0,discovery
+GSE43696,GSM1068489,Bronchial Epithelial Cells MMA biological 2119J,mild_moderate_asthma,unknown,0.934222737098587,3,1.0,discovery
+GSE43696,GSM1068490,Bronchial Epithelial Cells MMA biological 2131Z,mild_moderate_asthma,unknown,-0.6879989626669136,3,1.0,discovery
+GSE43696,GSM1068491,Bronchial Epithelial Cells MMA biological 2163M,mild_moderate_asthma,unknown,-1.0451901387088045,3,1.0,discovery
+GSE43696,GSM1068492,Bronchial Epithelial Cells MMA biological 2230B,mild_moderate_asthma,unknown,-0.6235207757602267,3,1.0,discovery
+GSE43696,GSM1068493,Bronchial Epithelial Cells MMA biological 0114X,mild_moderate_asthma,unknown,-0.809921584795657,3,1.0,discovery
+GSE43696,GSM1068494,Bronchial Epithelial Cells MMA biological 0211F,mild_moderate_asthma,unknown,0.08448645332437055,3,1.0,discovery
+GSE43696,GSM1068495,Bronchial Epithelial Cells MMA biological 0828C,mild_moderate_asthma,unknown,-0.0550855658699525,3,1.0,discovery
+GSE43696,GSM1068496,Bronchial Epithelial Cells MMA biological 1753C,mild_moderate_asthma,unknown,-0.41295620066959265,3,1.0,discovery
+GSE43696,GSM1068497,Bronchial Epithelial Cells MMA biological 1765J,mild_moderate_asthma,unknown,-0.7542537528400008,3,1.0,discovery
+GSE43696,GSM1068498,Bronchial Epithelial Cells MMA biological 1780F,mild_moderate_asthma,unknown,-0.9681943989311459,3,1.0,discovery
+GSE43696,GSM1068499,Bronchial Epithelial Cells MMA biological 1815Y,mild_moderate_asthma,unknown,-0.5925505895470767,3,1.0,discovery
+GSE43696,GSM1068500,Bronchial Epithelial Cells MMA biological 1821T,mild_moderate_asthma,unknown,0.11107593281681671,3,1.0,discovery
+GSE43696,GSM1068501,Bronchial Epithelial Cells MMA biological 2001M,mild_moderate_asthma,unknown,-0.11095453416599536,3,1.0,discovery
+GSE43696,GSM1068502,Bronchial Epithelial Cells MMA biological 2003Q,mild_moderate_asthma,unknown,-0.7551557262949412,3,1.0,discovery
+GSE43696,GSM1068503,Bronchial Epithelial Cells MMA biological 2065M,mild_moderate_asthma,unknown,-0.6170980482231537,3,1.0,discovery
+GSE43696,GSM1068504,Bronchial Epithelial Cells MMA biological 2122Y,mild_moderate_asthma,unknown,-0.018558915186393927,3,1.0,discovery
+GSE43696,GSM1068505,Bronchial Epithelial Cells MMA biological 2130X,mild_moderate_asthma,unknown,0.1984748617892352,3,1.0,discovery
+GSE43696,GSM1068506,Bronchial Epithelial Cells MMA biological 2134F,mild_moderate_asthma,unknown,1.5211065748259962,3,1.0,discovery
+GSE43696,GSM1068507,Bronchial Epithelial Cells MMA biological 2154L,mild_moderate_asthma,unknown,1.0081494337295587,3,1.0,discovery
+GSE43696,GSM1068508,Bronchial Epithelial Cells MMA biological 2198F,mild_moderate_asthma,unknown,-0.21936372694561632,3,1.0,discovery
+GSE43696,GSM1068509,Bronchial Epithelial Cells MMA biological 1691G,mild_moderate_asthma,unknown,-0.33764019313599225,3,1.0,discovery
+GSE43696,GSM1068510,Bronchial Epithelial Cells MMA biological 2048M,mild_moderate_asthma,unknown,0.6720615346446873,3,1.0,discovery
+GSE43696,GSM1068511,Bronchial Epithelial Cells MMA biological 2073L,mild_moderate_asthma,unknown,0.43625495222750005,3,1.0,discovery
+GSE43696,GSM1068512,Bronchial Epithelial Cells MMA biological 2079X,mild_moderate_asthma,unknown,0.83225988125798,3,1.0,discovery
+GSE43696,GSM1068513,Bronchial Epithelial Cells MMA biological 2139P,mild_moderate_asthma,unknown,0.31388753656658164,3,1.0,discovery
+GSE43696,GSM1068514,Bronchial Epithelial Cells MMA biological 2143G,mild_moderate_asthma,unknown,-0.1688881634569247,3,1.0,discovery
+GSE43696,GSM1068515,Bronchial Epithelial Cells MMA biological 0154V,mild_moderate_asthma,unknown,-0.6254552588587162,3,1.0,discovery
+GSE43696,GSM1068516,Bronchial Epithelial Cells MMA biological 0667E,mild_moderate_asthma,unknown,0.6622347629210582,3,1.0,discovery
+GSE43696,GSM1068517,Bronchial Epithelial Cells MMA biological 1708X,mild_moderate_asthma,unknown,-0.9012275255143388,3,1.0,discovery
+GSE43696,GSM1068518,Bronchial Epithelial Cells MMA biological 1751Y,mild_moderate_asthma,unknown,-0.6033363586968515,3,1.0,discovery
+GSE43696,GSM1068519,Bronchial Epithelial Cells MMA biological 1784N,mild_moderate_asthma,unknown,0.960561530308209,3,1.0,discovery
+GSE43696,GSM1068520,Bronchial Epithelial Cells MMA biological 1790I,mild_moderate_asthma,unknown,0.26319911649692906,3,1.0,discovery
+GSE43696,GSM1068521,Bronchial Epithelial Cells MMA biological 1863J,mild_moderate_asthma,unknown,0.4393877496069722,3,1.0,discovery
+GSE43696,GSM1068522,Bronchial Epithelial Cells MMA biological 1945L,mild_moderate_asthma,unknown,-0.4663769956633472,3,1.0,discovery
+GSE43696,GSM1068523,Bronchial Epithelial Cells MMA biological 1958U,mild_moderate_asthma,unknown,0.2106193417071769,3,1.0,discovery
+GSE43696,GSM1068524,Bronchial Epithelial Cells MMA biological 1973Q,mild_moderate_asthma,unknown,0.3436185893945103,3,1.0,discovery
+GSE43696,GSM1068525,Bronchial Epithelial Cells MMA biological 2014V,mild_moderate_asthma,unknown,-0.18198477472953178,3,1.0,discovery
+GSE43696,GSM1068526,Bronchial Epithelial Cells MMA biological 2128K,mild_moderate_asthma,unknown,0.9641750166644615,3,1.0,discovery
+GSE43696,GSM1068527,Bronchial Epithelial Cells MMA biological 2156P,mild_moderate_asthma,unknown,1.1069936418792279,3,1.0,discovery
+GSE43696,GSM1068528,Bronchial Epithelial Cells SA biological 0658D,severe_asthma,unknown,-0.36445695341677803,3,1.0,discovery
+GSE43696,GSM1068529,Bronchial Epithelial Cells SA biological 1566D,severe_asthma,unknown,0.3797385829786503,3,1.0,discovery
+GSE43696,GSM1068530,Bronchial Epithelial Cells SA biological 1568H,severe_asthma,unknown,-0.40254214426121876,3,1.0,discovery
+GSE43696,GSM1068531,Bronchial Epithelial Cells SA biological 1578K,severe_asthma,unknown,-1.1416811591894107,3,1.0,discovery
+GSE43696,GSM1068532,Bronchial Epithelial Cells SA biological 1623P,severe_asthma,unknown,0.3942519836764955,3,1.0,discovery
+GSE43696,GSM1068533,Bronchial Epithelial Cells SA biological 1628Z,severe_asthma,unknown,0.383400965140915,3,1.0,discovery
+GSE43696,GSM1068534,Bronchial Epithelial Cells SA biological 1661X,severe_asthma,unknown,0.9542514482987349,3,1.0,discovery
+GSE43696,GSM1068535,Bronchial Epithelial Cells SA biological 1683H,severe_asthma,unknown,1.4055914562037792,3,1.0,discovery
+GSE43696,GSM1068536,Bronchial Epithelial Cells SA biological 1743Z,severe_asthma,unknown,0.28004585195126874,3,1.0,discovery
+GSE43696,GSM1068537,Bronchial Epithelial Cells SA biological 1744B,severe_asthma,unknown,0.8656357420473085,3,1.0,discovery
+GSE43696,GSM1068538,Bronchial Epithelial Cells SA biological 1771E,severe_asthma,unknown,0.556404653212757,3,1.0,discovery
+GSE43696,GSM1068539,Bronchial Epithelial Cells SA biological 1841Z,severe_asthma,unknown,0.3242007048021824,3,1.0,discovery
+GSE43696,GSM1068540,Bronchial Epithelial Cells SA biological 1870G,severe_asthma,unknown,0.767479368417412,3,1.0,discovery
+GSE43696,GSM1068541,Bronchial Epithelial Cells SA biological 1918I,severe_asthma,unknown,-0.46087418120285223,3,1.0,discovery
+GSE43696,GSM1068542,Bronchial Epithelial Cells SA biological 1921X,severe_asthma,unknown,0.8285602775632723,3,1.0,discovery
+GSE43696,GSM1068543,Bronchial Epithelial Cells SA biological 1929N,severe_asthma,unknown,0.6852409657344638,3,1.0,discovery
+GSE43696,GSM1068544,Bronchial Epithelial Cells SA biological 1941D,severe_asthma,unknown,-0.5016498721876128,3,1.0,discovery
+GSE43696,GSM1068545,Bronchial Epithelial Cells SA biological 1964P,severe_asthma,unknown,-0.27352884478201317,3,1.0,discovery
+GSE43696,GSM1068546,Bronchial Epithelial Cells SA biological 1969Z,severe_asthma,unknown,1.0007072937446406,3,1.0,discovery
+GSE43696,GSM1068547,Bronchial Epithelial Cells SA biological 1970K,severe_asthma,unknown,0.6110484490478899,3,1.0,discovery
+GSE43696,GSM1068548,Bronchial Epithelial Cells SA biological 1986Z,severe_asthma,unknown,0.12291105987884197,3,1.0,discovery
+GSE43696,GSM1068549,Bronchial Epithelial Cells SA biological 1987B,severe_asthma,unknown,-3.383426394242869,3,1.0,discovery
+GSE43696,GSM1068550,Bronchial Epithelial Cells SA biological 1989F,severe_asthma,unknown,0.8138206949737786,3,1.0,discovery
+GSE43696,GSM1068551,Bronchial Epithelial Cells SA biological 1997E,severe_asthma,unknown,-0.20769419178398085,3,1.0,discovery
+GSE43696,GSM1068552,Bronchial Epithelial Cells SA biological 1998G,severe_asthma,unknown,-0.06368325824375005,3,1.0,discovery
+GSE43696,GSM1068553,Bronchial Epithelial Cells SA biological 2016Z,severe_asthma,unknown,0.31756328606511386,3,1.0,discovery
+GSE43696,GSM1068554,Bronchial Epithelial Cells SA biological 2030T,severe_asthma,unknown,0.08871822876881134,3,1.0,discovery
+GSE43696,GSM1068555,Bronchial Epithelial Cells SA biological 2040W,severe_asthma,unknown,0.36728924657390866,3,1.0,discovery
+GSE43696,GSM1068556,Bronchial Epithelial Cells SA biological 2047K,severe_asthma,unknown,-0.23897136010361256,3,1.0,discovery
+GSE43696,GSM1068557,Bronchial Epithelial Cells SA biological 2102S,severe_asthma,unknown,-0.09682730091565454,3,1.0,discovery
+GSE43696,GSM1068558,Bronchial Epithelial Cells SA biological 2111T,severe_asthma,unknown,0.804733743577358,3,1.0,discovery
+GSE43696,GSM1068559,Bronchial Epithelial Cells SA biological 2118H,severe_asthma,unknown,0.2354447370133287,3,1.0,discovery
+GSE43696,GSM1068560,Bronchial Epithelial Cells SA biological 2136J,severe_asthma,unknown,1.0195794960604707,3,1.0,discovery
+GSE43696,GSM1068561,Bronchial Epithelial Cells SA biological 2147O,severe_asthma,unknown,0.8882569574454124,3,1.0,discovery
+GSE43696,GSM1068562,Bronchial Epithelial Cells SA biological 2166S,severe_asthma,unknown,0.6645639143747953,3,1.0,discovery
+GSE43696,GSM1068563,Bronchial Epithelial Cells SA biological 2177X,severe_asthma,unknown,0.2570577246616761,3,1.0,discovery
+GSE43696,GSM1068564,Bronchial Epithelial Cells SA biological 2184U,severe_asthma,unknown,0.49649681374396143,3,1.0,discovery
+GSE43696,GSM1068565,Bronchial Epithelial Cells SA biological 2254P,severe_asthma,unknown,0.5957879853447312,3,1.0,discovery
+GSE63142,GSM1541999,Bronchial Epithelial Cells control biological rep1,control,unknown,0.021537719633092704,3,1.0,main_external_validation
+GSE63142,GSM1542000,Bronchial Epithelial Cells control biological rep2,control,unknown,0.7448747861040393,3,1.0,main_external_validation
+GSE63142,GSM1542001,Bronchial Epithelial Cells control biological rep3,control,unknown,-0.22965346215252377,3,1.0,main_external_validation
+GSE63142,GSM1542002,Bronchial Epithelial Cells control biological rep4,control,unknown,-0.80846333870981,3,1.0,main_external_validation
+GSE63142,GSM1542003,Bronchial Epithelial Cells control biological rep5,control,unknown,-0.5704185410199824,3,1.0,main_external_validation
+GSE63142,GSM1542004,Bronchial Epithelial Cells control biological rep6,control,unknown,-0.5378233544262124,3,1.0,main_external_validation
+GSE63142,GSM1542005,Bronchial Epithelial Cells control biological rep7,control,unknown,0.060469502278935626,3,1.0,main_external_validation
+GSE63142,GSM1542006,Bronchial Epithelial Cells control biological rep8,control,unknown,0.9066196030888617,3,1.0,main_external_validation
+GSE63142,GSM1542007,Bronchial Epithelial Cells control biological rep9,control,unknown,0.41700141603619884,3,1.0,main_external_validation
+GSE63142,GSM1542008,Bronchial Epithelial Cells control biological rep10,control,unknown,0.29669099622462164,3,1.0,main_external_validation
+GSE63142,GSM1542009,Bronchial Epithelial Cells control biological rep11,control,unknown,-0.5063592810965586,3,1.0,main_external_validation
+GSE63142,GSM1542010,Bronchial Epithelial Cells control biological rep12,control,unknown,-1.305384615813188,3,1.0,main_external_validation
+GSE63142,GSM1542011,Bronchial Epithelial Cells control biological rep13,control,unknown,-0.8307322463299197,3,1.0,main_external_validation
+GSE63142,GSM1542012,Bronchial Epithelial Cells control biological rep14,control,unknown,0.14934465447300008,3,1.0,main_external_validation
+GSE63142,GSM1542013,Bronchial Epithelial Cells control biological rep15,control,unknown,0.24308817700147514,3,1.0,main_external_validation
+GSE63142,GSM1542014,Bronchial Epithelial Cells control biological rep16,control,unknown,-0.4888943451296752,3,1.0,main_external_validation
+GSE63142,GSM1542015,Bronchial Epithelial Cells control biological rep17,control,unknown,-0.5774273118618115,3,1.0,main_external_validation
+GSE63142,GSM1542016,Bronchial Epithelial Cells control biological rep18,control,unknown,-0.6195437392752372,3,1.0,main_external_validation
+GSE63142,GSM1542017,Bronchial Epithelial Cells control biological rep19,control,unknown,-0.8441310993219568,3,1.0,main_external_validation
+GSE63142,GSM1542018,Bronchial Epithelial Cells control biological rep20,control,unknown,-1.5773049046161205,3,1.0,main_external_validation
+GSE63142,GSM1542019,Bronchial Epithelial Cells control biological rep21,control,unknown,-0.9640099129489886,3,1.0,main_external_validation
+GSE63142,GSM1542020,Bronchial Epithelial Cells control biological rep22,control,unknown,0.11138652273123247,3,1.0,main_external_validation
+GSE63142,GSM1542021,Bronchial Epithelial Cells control biological rep23,control,unknown,-0.006622931343765866,3,1.0,main_external_validation
+GSE63142,GSM1542022,Bronchial Epithelial Cells control biological rep24,control,unknown,0.026912448614004936,3,1.0,main_external_validation
+GSE63142,GSM1542023,Bronchial Epithelial Cells control biological rep25,control,unknown,0.33911928023169313,3,1.0,main_external_validation
+GSE63142,GSM1542024,Bronchial Epithelial Cells control biological rep26,control,unknown,0.8494944229929061,3,1.0,main_external_validation
+GSE63142,GSM1542025,Bronchial Epithelial Cells control biological rep27,control,unknown,0.44563257982531823,3,1.0,main_external_validation
+GSE63142,GSM1542026,Bronchial Epithelial Cells not severe biological rep1,mild_moderate_asthma,unknown,0.7095762049997102,3,1.0,main_external_validation
+GSE63142,GSM1542027,Bronchial Epithelial Cells not severe biological rep2,mild_moderate_asthma,unknown,-1.23990118450956,3,1.0,main_external_validation
+GSE63142,GSM1542028,Bronchial Epithelial Cells not severe biological rep3,mild_moderate_asthma,unknown,-0.6303591399863168,3,1.0,main_external_validation
+GSE63142,GSM1542029,Bronchial Epithelial Cells not severe biological rep4,mild_moderate_asthma,unknown,1.0457066149637448,3,1.0,main_external_validation
+GSE63142,GSM1542030,Bronchial Epithelial Cells not severe biological rep5,mild_moderate_asthma,unknown,0.05537609365169882,3,1.0,main_external_validation
+GSE63142,GSM1542031,Bronchial Epithelial Cells not severe biological rep6,mild_moderate_asthma,unknown,0.8875353469922765,3,1.0,main_external_validation
+GSE63142,GSM1542032,Bronchial Epithelial Cells not severe biological rep7,mild_moderate_asthma,unknown,0.6808765261496165,3,1.0,main_external_validation
+GSE63142,GSM1542033,Bronchial Epithelial Cells not severe biological rep8,mild_moderate_asthma,unknown,-0.47926359358175236,3,1.0,main_external_validation
+GSE63142,GSM1542034,Bronchial Epithelial Cells not severe biological rep9,mild_moderate_asthma,unknown,0.07022853202039003,3,1.0,main_external_validation
+GSE63142,GSM1542035,Bronchial Epithelial Cells not severe biological rep10,mild_moderate_asthma,unknown,-0.30858973640517506,3,1.0,main_external_validation
+GSE63142,GSM1542036,Bronchial Epithelial Cells not severe biological rep11,mild_moderate_asthma,unknown,0.3788099238747846,3,1.0,main_external_validation
+GSE63142,GSM1542037,Bronchial Epithelial Cells not severe biological rep12,mild_moderate_asthma,unknown,-0.36216808595844285,3,1.0,main_external_validation
+GSE63142,GSM1542038,Bronchial Epithelial Cells not severe biological rep13,mild_moderate_asthma,unknown,0.2757114995754879,3,1.0,main_external_validation
+GSE63142,GSM1542039,Bronchial Epithelial Cells not severe biological rep14,mild_moderate_asthma,unknown,-0.6738105214404962,3,1.0,main_external_validation
+GSE63142,GSM1542040,Bronchial Epithelial Cells not severe biological rep15,mild_moderate_asthma,unknown,-0.9041247767178677,3,1.0,main_external_validation
+GSE63142,GSM1542041,Bronchial Epithelial Cells not severe biological rep16,mild_moderate_asthma,unknown,-0.5352409101210743,3,1.0,main_external_validation
+GSE63142,GSM1542042,Bronchial Epithelial Cells not severe biological rep17,mild_moderate_asthma,unknown,-0.1019731238099059,3,1.0,main_external_validation
+GSE63142,GSM1542043,Bronchial Epithelial Cells not severe biological rep18,mild_moderate_asthma,unknown,-0.70109637219847,3,1.0,main_external_validation
+GSE63142,GSM1542044,Bronchial Epithelial Cells not severe biological rep19,mild_moderate_asthma,unknown,-1.095679227934154,3,1.0,main_external_validation
+GSE63142,GSM1542045,Bronchial Epithelial Cells not severe biological rep20,mild_moderate_asthma,unknown,-1.076926667762091,3,1.0,main_external_validation
+GSE63142,GSM1542046,Bronchial Epithelial Cells not severe biological rep21,mild_moderate_asthma,unknown,0.09119842698017326,3,1.0,main_external_validation
+GSE63142,GSM1542047,Bronchial Epithelial Cells not severe biological rep22,mild_moderate_asthma,unknown,1.1033494367665702,3,1.0,main_external_validation
+GSE63142,GSM1542048,Bronchial Epithelial Cells not severe biological rep23,mild_moderate_asthma,unknown,0.3627879212185279,3,1.0,main_external_validation
+GSE63142,GSM1542049,Bronchial Epithelial Cells not severe biological rep24,mild_moderate_asthma,unknown,-0.5607107897556398,3,1.0,main_external_validation
+GSE63142,GSM1542050,Bronchial Epithelial Cells not severe biological rep25,mild_moderate_asthma,unknown,0.47553838215107874,3,1.0,main_external_validation
+GSE63142,GSM1542051,Bronchial Epithelial Cells not severe biological rep26,mild_moderate_asthma,unknown,0.509955758222512,3,1.0,main_external_validation
+GSE63142,GSM1542052,Bronchial Epithelial Cells not severe biological rep27,mild_moderate_asthma,unknown,0.6194916888326821,3,1.0,main_external_validation
+GSE63142,GSM1542053,Bronchial Epithelial Cells not severe biological rep28,mild_moderate_asthma,unknown,-1.1288322805121576,3,1.0,main_external_validation
+GSE63142,GSM1542054,Bronchial Epithelial Cells not severe biological rep29,mild_moderate_asthma,unknown,-0.6819388960676477,3,1.0,main_external_validation
+GSE63142,GSM1542055,Bronchial Epithelial Cells not severe biological rep30,mild_moderate_asthma,unknown,-0.16133254134726407,3,1.0,main_external_validation
+GSE63142,GSM1542056,Bronchial Epithelial Cells not severe biological rep31,mild_moderate_asthma,unknown,0.1334516771438503,3,1.0,main_external_validation
+GSE63142,GSM1542057,Bronchial Epithelial Cells not severe biological rep32,mild_moderate_asthma,unknown,-0.4790126635439462,3,1.0,main_external_validation
+GSE63142,GSM1542058,Bronchial Epithelial Cells not severe biological rep33,mild_moderate_asthma,unknown,-1.0902562828159306,3,1.0,main_external_validation
+GSE63142,GSM1542059,Bronchial Epithelial Cells not severe biological rep34,mild_moderate_asthma,unknown,-0.35496820933374035,3,1.0,main_external_validation
+GSE63142,GSM1542060,Bronchial Epithelial Cells not severe biological rep35,mild_moderate_asthma,unknown,-0.44451629483970656,3,1.0,main_external_validation
+GSE63142,GSM1542061,Bronchial Epithelial Cells not severe biological rep36,mild_moderate_asthma,unknown,0.32294342773633505,3,1.0,main_external_validation
+GSE63142,GSM1542062,Bronchial Epithelial Cells not severe biological rep37,mild_moderate_asthma,unknown,-0.78217907389519,3,1.0,main_external_validation
+GSE63142,GSM1542063,Bronchial Epithelial Cells not severe biological rep38,mild_moderate_asthma,unknown,-0.9814121263960844,3,1.0,main_external_validation
+GSE63142,GSM1542064,Bronchial Epithelial Cells not severe biological rep39,mild_moderate_asthma,unknown,0.3606440525742909,3,1.0,main_external_validation
+GSE63142,GSM1542065,Bronchial Epithelial Cells not severe biological rep40,mild_moderate_asthma,unknown,0.8093169273251101,3,1.0,main_external_validation
+GSE63142,GSM1542066,Bronchial Epithelial Cells not severe biological rep41,mild_moderate_asthma,unknown,0.29078051705900904,3,1.0,main_external_validation
+GSE63142,GSM1542067,Bronchial Epithelial Cells not severe biological rep42,mild_moderate_asthma,unknown,-0.30582745464454425,3,1.0,main_external_validation
+GSE63142,GSM1542068,Bronchial Epithelial Cells not severe biological rep43,mild_moderate_asthma,unknown,0.6665428222653412,3,1.0,main_external_validation
+GSE63142,GSM1542069,Bronchial Epithelial Cells not severe biological rep44,mild_moderate_asthma,unknown,0.05502014096383286,3,1.0,main_external_validation
+GSE63142,GSM1542070,Bronchial Epithelial Cells not severe biological rep45,mild_moderate_asthma,unknown,-0.9250238856828638,3,1.0,main_external_validation
+GSE63142,GSM1542071,Bronchial Epithelial Cells not severe biological rep46,mild_moderate_asthma,unknown,1.566618640801021,3,1.0,main_external_validation
+GSE63142,GSM1542072,Bronchial Epithelial Cells not severe biological rep47,mild_moderate_asthma,unknown,0.008500559945878802,3,1.0,main_external_validation
+GSE63142,GSM1542073,Bronchial Epithelial Cells not severe biological rep48,mild_moderate_asthma,unknown,-0.6242191559386064,3,1.0,main_external_validation
+GSE63142,GSM1542074,Bronchial Epithelial Cells not severe biological rep49,mild_moderate_asthma,unknown,0.8000997293966511,3,1.0,main_external_validation
+GSE63142,GSM1542075,Bronchial Epithelial Cells not severe biological rep50,mild_moderate_asthma,unknown,0.949925043952582,3,1.0,main_external_validation
+GSE63142,GSM1542076,Bronchial Epithelial Cells not severe biological rep51,mild_moderate_asthma,unknown,-1.4290300252286066,3,1.0,main_external_validation
+GSE63142,GSM1542077,Bronchial Epithelial Cells not severe biological rep52,mild_moderate_asthma,unknown,0.15659539450620805,3,1.0,main_external_validation
+GSE63142,GSM1542078,Bronchial Epithelial Cells not severe biological rep53,mild_moderate_asthma,unknown,-0.016233437438575877,3,1.0,main_external_validation
+GSE63142,GSM1542079,Bronchial Epithelial Cells not severe biological rep54,mild_moderate_asthma,unknown,-0.588470617474172,3,1.0,main_external_validation
+GSE63142,GSM1542080,Bronchial Epithelial Cells not severe biological rep55,mild_moderate_asthma,unknown,0.1506603270892748,3,1.0,main_external_validation
+GSE63142,GSM1542081,Bronchial Epithelial Cells not severe biological rep56,mild_moderate_asthma,unknown,-0.1892277681946276,3,1.0,main_external_validation
+GSE63142,GSM1542082,Bronchial Epithelial Cells not severe biological rep57,mild_moderate_asthma,unknown,-0.8832119060617755,3,1.0,main_external_validation
+GSE63142,GSM1542083,Bronchial Epithelial Cells not severe biological rep58,mild_moderate_asthma,unknown,-0.08211694763437076,3,1.0,main_external_validation
+GSE63142,GSM1542084,Bronchial Epithelial Cells not severe biological rep59,mild_moderate_asthma,unknown,-0.865620744719022,3,1.0,main_external_validation
+GSE63142,GSM1542085,Bronchial Epithelial Cells not severe biological rep60,mild_moderate_asthma,unknown,-0.20626712890213628,3,1.0,main_external_validation
+GSE63142,GSM1542086,Bronchial Epithelial Cells not severe biological rep61,mild_moderate_asthma,unknown,0.3271502753470217,3,1.0,main_external_validation
+GSE63142,GSM1542087,Bronchial Epithelial Cells not severe biological rep62,mild_moderate_asthma,unknown,-0.28533531722338884,3,1.0,main_external_validation
+GSE63142,GSM1542088,Bronchial Epithelial Cells not severe biological rep63,mild_moderate_asthma,unknown,-0.5558441662283627,3,1.0,main_external_validation
+GSE63142,GSM1542089,Bronchial Epithelial Cells not severe biological rep64,mild_moderate_asthma,unknown,-0.1346857021357104,3,1.0,main_external_validation
+GSE63142,GSM1542090,Bronchial Epithelial Cells not severe biological rep65,mild_moderate_asthma,unknown,-0.2574417026476307,3,1.0,main_external_validation
+GSE63142,GSM1542091,Bronchial Epithelial Cells not severe biological rep66,mild_moderate_asthma,unknown,-0.5277633573200283,3,1.0,main_external_validation
+GSE63142,GSM1542092,Bronchial Epithelial Cells not severe biological rep67,mild_moderate_asthma,unknown,-0.16078938634977905,3,1.0,main_external_validation
+GSE63142,GSM1542093,Bronchial Epithelial Cells not severe biological rep68,mild_moderate_asthma,unknown,-0.2918595260210607,3,1.0,main_external_validation
+GSE63142,GSM1542094,Bronchial Epithelial Cells not severe biological rep69,mild_moderate_asthma,unknown,-0.5299356562412472,3,1.0,main_external_validation
+GSE63142,GSM1542095,Bronchial Epithelial Cells not severe biological rep70,mild_moderate_asthma,unknown,-1.1094488631822488,3,1.0,main_external_validation
+GSE63142,GSM1542096,Bronchial Epithelial Cells not severe biological rep71,mild_moderate_asthma,unknown,-0.8679964776505426,3,1.0,main_external_validation
+GSE63142,GSM1542097,Bronchial Epithelial Cells not severe biological rep72,mild_moderate_asthma,unknown,-0.9811624304273021,3,1.0,main_external_validation
+GSE63142,GSM1542098,Bronchial Epithelial Cells severe biological rep1,severe_asthma,unknown,0.895108856202185,3,1.0,main_external_validation
+GSE63142,GSM1542099,Bronchial Epithelial Cells severe biological rep2,severe_asthma,unknown,-0.1690602493846628,3,1.0,main_external_validation
+GSE63142,GSM1542100,Bronchial Epithelial Cells severe biological rep3,severe_asthma,unknown,0.30252671495123384,3,1.0,main_external_validation
+GSE63142,GSM1542101,Bronchial Epithelial Cells severe biological rep4,severe_asthma,unknown,-0.370985729121417,3,1.0,main_external_validation
+GSE63142,GSM1542102,Bronchial Epithelial Cells severe biological rep5,severe_asthma,unknown,0.86044243916088,3,1.0,main_external_validation
+GSE63142,GSM1542103,Bronchial Epithelial Cells severe biological rep6,severe_asthma,unknown,0.8132537883456163,3,1.0,main_external_validation
+GSE63142,GSM1542104,Bronchial Epithelial Cells severe biological rep7,severe_asthma,unknown,-0.05397136062116734,3,1.0,main_external_validation
+GSE63142,GSM1542105,Bronchial Epithelial Cells severe biological rep8,severe_asthma,unknown,0.26407012461346174,3,1.0,main_external_validation
+GSE63142,GSM1542106,Bronchial Epithelial Cells severe biological rep9,severe_asthma,unknown,-0.2539692316313249,3,1.0,main_external_validation
+GSE63142,GSM1542107,Bronchial Epithelial Cells severe biological rep10,severe_asthma,unknown,-1.0087049116677995,3,1.0,main_external_validation
+GSE63142,GSM1542108,Bronchial Epithelial Cells severe biological rep11,severe_asthma,unknown,0.5611790556338062,3,1.0,main_external_validation
+GSE63142,GSM1542109,Bronchial Epithelial Cells severe biological rep12,severe_asthma,unknown,0.5847714332933328,3,1.0,main_external_validation
+GSE63142,GSM1542110,Bronchial Epithelial Cells severe biological rep13,severe_asthma,unknown,0.28393977493930106,3,1.0,main_external_validation
+GSE63142,GSM1542111,Bronchial Epithelial Cells severe biological rep14,severe_asthma,unknown,0.40689793266641905,3,1.0,main_external_validation
+GSE63142,GSM1542112,Bronchial Epithelial Cells severe biological rep15,severe_asthma,unknown,1.2887739354260852,3,1.0,main_external_validation
+GSE63142,GSM1542113,Bronchial Epithelial Cells severe biological rep16,severe_asthma,unknown,1.1804493030250967,3,1.0,main_external_validation
+GSE63142,GSM1542114,Bronchial Epithelial Cells severe biological rep17,severe_asthma,unknown,-0.23565691253709628,3,1.0,main_external_validation
+GSE63142,GSM1542115,Bronchial Epithelial Cells severe biological rep18,severe_asthma,unknown,0.33622526011775866,3,1.0,main_external_validation
+GSE63142,GSM1542116,Bronchial Epithelial Cells severe biological rep19,severe_asthma,unknown,1.2683685321481282,3,1.0,main_external_validation
+GSE63142,GSM1542117,Bronchial Epithelial Cells severe biological rep20,severe_asthma,unknown,0.608971420544283,3,1.0,main_external_validation
+GSE63142,GSM1542118,Bronchial Epithelial Cells severe biological rep21,severe_asthma,unknown,0.34895167226817625,3,1.0,main_external_validation
+GSE63142,GSM1542119,Bronchial Epithelial Cells severe biological rep22,severe_asthma,unknown,1.149515374768035,3,1.0,main_external_validation
+GSE63142,GSM1542120,Bronchial Epithelial Cells severe biological rep23,severe_asthma,unknown,0.038838470449834184,3,1.0,main_external_validation
+GSE63142,GSM1542121,Bronchial Epithelial Cells severe biological rep24,severe_asthma,unknown,0.5862653897736704,3,1.0,main_external_validation
+GSE63142,GSM1542122,Bronchial Epithelial Cells severe biological rep25,severe_asthma,unknown,0.4487019308468108,3,1.0,main_external_validation
+GSE63142,GSM1542123,Bronchial Epithelial Cells severe biological rep26,severe_asthma,unknown,-0.5052683327855364,3,1.0,main_external_validation
+GSE63142,GSM1542124,Bronchial Epithelial Cells severe biological rep27,severe_asthma,unknown,-0.6197007792337269,3,1.0,main_external_validation
+GSE63142,GSM1542125,Bronchial Epithelial Cells severe biological rep28,severe_asthma,unknown,1.1476355963243374,3,1.0,main_external_validation
+GSE63142,GSM1542126,Bronchial Epithelial Cells severe biological rep29,severe_asthma,unknown,0.7643713178038888,3,1.0,main_external_validation
+GSE63142,GSM1542127,Bronchial Epithelial Cells severe biological rep30,severe_asthma,unknown,-0.08188872076847482,3,1.0,main_external_validation
+GSE63142,GSM1542128,Bronchial Epithelial Cells severe biological rep31,severe_asthma,unknown,0.6283540059388856,3,1.0,main_external_validation
+GSE63142,GSM1542129,Bronchial Epithelial Cells severe biological rep32,severe_asthma,unknown,-0.5926187550964056,3,1.0,main_external_validation
+GSE63142,GSM1542130,Bronchial Epithelial Cells severe biological rep33,severe_asthma,unknown,-0.3053655755044711,3,1.0,main_external_validation
+GSE63142,GSM1542131,Bronchial Epithelial Cells severe biological rep34,severe_asthma,unknown,0.005988087200631172,3,1.0,main_external_validation
+GSE63142,GSM1542132,Bronchial Epithelial Cells severe biological rep35,severe_asthma,unknown,-0.22526435257026348,3,1.0,main_external_validation
+GSE63142,GSM1542133,Bronchial Epithelial Cells severe biological rep36,severe_asthma,unknown,-0.05987754492427624,3,1.0,main_external_validation
+GSE63142,GSM1542134,Bronchial Epithelial Cells severe biological rep37,severe_asthma,unknown,0.7738643722653921,3,1.0,main_external_validation
+GSE63142,GSM1542135,Bronchial Epithelial Cells severe biological rep38,severe_asthma,unknown,-0.2976413700277126,3,1.0,main_external_validation
+GSE63142,GSM1542136,Bronchial Epithelial Cells severe biological rep39,severe_asthma,unknown,-0.15803361325161605,3,1.0,main_external_validation
+GSE63142,GSM1542137,Bronchial Epithelial Cells severe biological rep40,severe_asthma,unknown,0.5295712035894294,3,1.0,main_external_validation
+GSE63142,GSM1542138,Bronchial Epithelial Cells severe biological rep41,severe_asthma,unknown,-0.08188292147134756,3,1.0,main_external_validation
+GSE63142,GSM1542139,Bronchial Epithelial Cells severe biological rep42,severe_asthma,unknown,0.8827643268969524,3,1.0,main_external_validation
+GSE63142,GSM1542140,Bronchial Epithelial Cells severe biological rep43,severe_asthma,unknown,1.1071188202154134,3,1.0,main_external_validation
+GSE63142,GSM1542141,Bronchial Epithelial Cells severe biological rep44,severe_asthma,unknown,0.4592386529405695,3,1.0,main_external_validation
+GSE63142,GSM1542142,Bronchial Epithelial Cells severe biological rep45,severe_asthma,unknown,0.11287657297089472,3,1.0,main_external_validation
+GSE63142,GSM1542143,Bronchial Epithelial Cells severe biological rep46,severe_asthma,unknown,0.2568964949010701,3,1.0,main_external_validation
+GSE63142,GSM1542144,Bronchial Epithelial Cells severe biological rep47,severe_asthma,unknown,0.3208483319147051,3,1.0,main_external_validation
+GSE63142,GSM1542145,Bronchial Epithelial Cells severe biological rep48,severe_asthma,unknown,0.4555502602505466,3,1.0,main_external_validation
+GSE63142,GSM1542146,Bronchial Epithelial Cells severe biological rep49,severe_asthma,unknown,0.3035439571884624,3,1.0,main_external_validation
+GSE63142,GSM1542147,Bronchial Epithelial Cells severe biological rep50,severe_asthma,unknown,0.4909344894764746,3,1.0,main_external_validation
+GSE63142,GSM1542148,Bronchial Epithelial Cells severe biological rep51,severe_asthma,unknown,1.5119886556866877,3,1.0,main_external_validation
+GSE63142,GSM1542149,Bronchial Epithelial Cells severe biological rep52,severe_asthma,unknown,0.4951227158712188,3,1.0,main_external_validation
+GSE63142,GSM1542150,Bronchial Epithelial Cells severe biological rep53,severe_asthma,unknown,0.8821101622714117,3,1.0,main_external_validation
+GSE63142,GSM1542151,Bronchial Epithelial Cells severe biological rep54,severe_asthma,unknown,-0.6586005224260749,3,1.0,main_external_validation
+GSE63142,GSM1542152,Bronchial Epithelial Cells severe biological rep55,severe_asthma,unknown,0.6241539001650328,3,1.0,main_external_validation
+GSE63142,GSM1542153,Bronchial Epithelial Cells severe biological rep56,severe_asthma,unknown,-0.31968321143779227,3,1.0,main_external_validation
+GSE76226,GSM1977153,epithelial brushing_severe_rep1,severe_asthma,unknown,0.48808101678401095,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977154,epithelial brushing_moderate_rep1,mild_moderate_asthma,unknown,0.3500611858104177,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977155,epithelial brushing_severe_rep2,severe_asthma,unknown,0.32158861270768535,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977156,epithelial brushing_moderate_rep2,mild_moderate_asthma,unknown,0.5768132149858072,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977157,epithelial brushing_severe_rep3,severe_asthma,unknown,0.3062363777161462,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977158,epithelial brushing_severe_rep4,severe_asthma,unknown,0.047619511613683385,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977159,epithelial brushing_severe_rep5,severe_asthma,unknown,0.3438538210323545,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977160,epithelial brushing_moderate_rep3,mild_moderate_asthma,unknown,0.13503041760813037,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977161,epithelial brushing_severe_rep6,severe_asthma,unknown,-0.6573759015584398,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977162,epithelial brushing_severe_rep7,severe_asthma,unknown,-0.1197819069513128,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977163,epithelial brushing_severe_rep8,severe_asthma,unknown,-0.6909880825916425,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977164,epithelial brushing_severe_rep9,severe_asthma,unknown,1.0504223564020867,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977165,epithelial brushing_severe_rep10,severe_asthma,unknown,0.4177863374978439,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977166,epithelial brushing_severe_rep11,severe_asthma,unknown,0.4068000651737621,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977167,epithelial brushing_severe_rep12,severe_asthma,unknown,1.721892397613876,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977168,epithelial brushing_moderate_rep4,mild_moderate_asthma,unknown,-0.36846458516894,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977169,epithelial brushing_moderate_rep5,mild_moderate_asthma,unknown,0.2805846312136381,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977170,epithelial brushing_severe_rep13,severe_asthma,unknown,-0.3769764157645865,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977171,epithelial brushing_moderate_rep6,mild_moderate_asthma,unknown,-1.1678483399096211,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977172,epithelial brushing_moderate_rep7,mild_moderate_asthma,unknown,-0.5102796781157884,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977173,epithelial brushing_moderate_rep8,mild_moderate_asthma,unknown,-1.500869557503656,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977174,epithelial brushing_moderate_rep9,mild_moderate_asthma,unknown,0.9026764200103576,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977175,epithelial brushing_severe_rep14,severe_asthma,unknown,0.2090199879153324,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977176,epithelial brushing_severe_rep15,severe_asthma,unknown,-0.22166802222592621,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977177,epithelial brushing_severe_rep16,severe_asthma,unknown,0.21037666224009377,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977178,epithelial brushing_severe_rep17,severe_asthma,unknown,-0.3579968363153371,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977179,epithelial brushing_moderate_rep10,mild_moderate_asthma,unknown,-0.9016673910736992,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977180,epithelial brushing_severe_rep18,severe_asthma,unknown,-0.35367055476950504,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977181,epithelial brushing_severe_rep19,severe_asthma,unknown,0.6158834037177972,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977182,epithelial brushing_severe_rep20,severe_asthma,unknown,-0.4318304563593173,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977183,epithelial brushing_severe_rep21,severe_asthma,unknown,0.6068136758083383,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977184,epithelial brushing_severe_rep22,severe_asthma,unknown,-0.7475642621679666,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977185,epithelial brushing_moderate_rep11,mild_moderate_asthma,unknown,-0.3374866560070642,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977186,epithelial brushing_moderate_rep12,mild_moderate_asthma,unknown,-0.3329272015481076,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977187,epithelial brushing_moderate_rep13,mild_moderate_asthma,unknown,-0.6075061633880332,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977188,epithelial brushing_severe_rep23,severe_asthma,unknown,0.9390245412029606,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977189,epithelial brushing_moderate_rep14,mild_moderate_asthma,unknown,0.12808398050810177,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977190,epithelial brushing_severe_rep24,severe_asthma,unknown,-0.06999848523819518,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977191,epithelial brushing_severe_rep25,severe_asthma,unknown,0.9288059473592555,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977192,epithelial brushing_moderate_rep15,mild_moderate_asthma,unknown,-0.23436809469727207,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977193,epithelial brushing_severe_rep26,severe_asthma,unknown,0.6496012625754348,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977194,epithelial brushing_severe_rep27,severe_asthma,unknown,-0.7941857410964387,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977195,epithelial brushing_severe_rep28,severe_asthma,unknown,-0.023267375783318667,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977196,epithelial brushing_moderate_rep16,mild_moderate_asthma,unknown,-0.037877652569744125,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977197,epithelial brushing_moderate_rep17,mild_moderate_asthma,unknown,0.1106837750504295,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977198,epithelial brushing_moderate_rep18,mild_moderate_asthma,unknown,0.021214844592059412,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977199,epithelial brushing_severe_rep29,severe_asthma,unknown,-0.6337231929048422,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977200,epithelial brushing_severe_rep30,severe_asthma,unknown,0.4721331655279676,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977201,epithelial brushing_moderate_rep19,mild_moderate_asthma,unknown,-0.8217751940958191,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977202,epithelial brushing_severe_rep31,severe_asthma,unknown,0.9165569300964851,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977203,epithelial brushing_severe_rep32,severe_asthma,unknown,-0.00839478545523295,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977204,epithelial brushing_severe_rep33,severe_asthma,unknown,0.3222307579792928,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977205,epithelial brushing_severe_rep34,severe_asthma,unknown,1.2812267519542928,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977206,epithelial brushing_moderate_rep20,mild_moderate_asthma,unknown,-0.404239832888901,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977207,epithelial brushing_moderate_rep21,mild_moderate_asthma,unknown,-0.057472279151854655,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977208,epithelial brushing_moderate_rep22,mild_moderate_asthma,unknown,0.0482905138002829,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977209,epithelial brushing_severe_rep35,severe_asthma,unknown,0.3080644896324529,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977210,epithelial brushing_severe_rep36,severe_asthma,unknown,-1.2895963577634642,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977211,epithelial brushing_moderate_rep23,mild_moderate_asthma,unknown,-0.5788861435228706,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977212,epithelial brushing_moderate_rep24,mild_moderate_asthma,unknown,0.8929806890441695,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977213,epithelial brushing_severe_rep37,severe_asthma,unknown,0.018934195628892314,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977214,epithelial brushing_severe_rep38,severe_asthma,unknown,-0.37702786490564044,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977215,epithelial brushing_moderate_rep25,mild_moderate_asthma,unknown,0.0829336947080847,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977216,epithelial brushing_severe_rep39,severe_asthma,unknown,-1.8054310179286275,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977217,epithelial brushing_severe_rep40,severe_asthma,unknown,0.9663652911696858,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977218,epithelial brushing_severe_rep41,severe_asthma,unknown,0.24938205497732988,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977219,epithelial brushing_severe_rep42,severe_asthma,unknown,-0.4192578490329488,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977220,epithelial brushing_moderate_rep26,mild_moderate_asthma,unknown,0.12766584138716092,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977221,epithelial brushing_severe_rep43,severe_asthma,unknown,-0.01740118461540427,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977222,epithelial brushing_moderate_rep27,mild_moderate_asthma,unknown,-0.1825781080065042,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977223,epithelial brushing_moderate_rep28,mild_moderate_asthma,unknown,0.426276178301431,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977224,epithelial brushing_severe_rep44,severe_asthma,unknown,0.5713859112501589,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977225,epithelial brushing_severe_rep45,severe_asthma,unknown,0.6756091155472211,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977226,epithelial brushing_severe_rep46,severe_asthma,unknown,0.2754121916020338,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977227,epithelial brushing_severe_rep47,severe_asthma,unknown,-2.206905334942128,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977228,epithelial brushing_moderate_rep29,mild_moderate_asthma,unknown,0.33952207417893165,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977229,epithelial brushing_severe_rep48,severe_asthma,unknown,-0.4098775279061263,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977230,epithelial brushing_severe_rep49,severe_asthma,unknown,0.9905206996027861,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977231,epithelial brushing_severe_rep50,severe_asthma,unknown,0.8289328008995587,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977232,epithelial brushing_severe_rep51,severe_asthma,unknown,-0.3092266749779737,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977233,epithelial brushing_moderate_rep30,mild_moderate_asthma,unknown,-0.4598829901265613,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977234,epithelial brushing_severe_rep52,severe_asthma,unknown,1.2255223666000024,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977235,epithelial brushing_severe_rep53,severe_asthma,unknown,0.8928428097047303,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977236,epithelial brushing_severe_rep54,severe_asthma,unknown,-0.8224340771970737,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977237,epithelial brushing_moderate_rep31,mild_moderate_asthma,unknown,0.5057458292338739,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977238,epithelial brushing_severe_rep55,severe_asthma,unknown,0.5749828206384888,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977239,epithelial brushing_severe_rep56,severe_asthma,unknown,-0.11800269830240384,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977240,epithelial brushing_severe_rep57,severe_asthma,unknown,-0.1924854608417015,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977241,epithelial brushing_severe_rep58,severe_asthma,unknown,0.066295731243732,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977242,epithelial brushing_moderate_rep32,mild_moderate_asthma,unknown,0.120520815117904,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977243,epithelial brushing_moderate_rep33,mild_moderate_asthma,unknown,-0.3165276755577249,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977244,epithelial brushing_severe_rep59,severe_asthma,unknown,0.22679233012618183,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977245,epithelial brushing_severe_rep60,severe_asthma,unknown,-0.24566156040176873,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977246,epithelial brushing_moderate_rep34,mild_moderate_asthma,unknown,-0.17063829187662732,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977247,epithelial brushing_moderate_rep35,mild_moderate_asthma,unknown,-0.9318680712421088,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977248,epithelial brushing_severe_rep61,severe_asthma,unknown,-1.0574974092615368,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977249,epithelial brushing_severe_rep62,severe_asthma,unknown,0.44110837228621785,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977250,epithelial brushing_severe_rep63,severe_asthma,unknown,-0.18644666076126148,2,0.6666666666666666,ubio_pred_validation
+GSE76226,GSM1977251,epithelial brushing_moderate_rep36,mild_moderate_asthma,unknown,-0.7493512649077625,2,0.6666666666666666,ubio_pred_validation
+GSE4302,GSM98141,01SAGEA,asthma_unspecified,unknown,-0.21889302670578456,3,1.0,type2_concordance_validation
+GSE4302,GSM98142,01SAGEA2,asthma_unspecified,unknown,0.41043281052168656,3,1.0,type2_concordance_validation
+GSE4302,GSM98143,02SAGEA2,asthma_unspecified,unknown,0.5081332066884742,3,1.0,type2_concordance_validation
+GSE4302,GSM98144,02SAGEA,asthma_unspecified,unknown,0.017329460123068834,3,1.0,type2_concordance_validation
+GSE4302,GSM98145,03SAGEA,asthma_unspecified,unknown,-0.49621311177181254,3,1.0,type2_concordance_validation
+GSE4302,GSM98146,03SAGEA2,asthma_unspecified,unknown,-0.9399501920773066,3,1.0,type2_concordance_validation
+GSE4302,GSM98147,04SAGEA2,asthma_unspecified,unknown,-0.02574914520480857,3,1.0,type2_concordance_validation
+GSE4302,GSM98148,04SAGEA,asthma_unspecified,unknown,-0.10588249346394307,3,1.0,type2_concordance_validation
+GSE4302,GSM98149,05SAGEA,asthma_unspecified,unknown,-0.7990240223022296,3,1.0,type2_concordance_validation
+GSE4302,GSM98150,05SAGEA2,asthma_unspecified,unknown,-1.0123328321056415,3,1.0,type2_concordance_validation
+GSE4302,GSM98151,06SAGEA2,asthma_unspecified,unknown,-0.5509706628984278,3,1.0,type2_concordance_validation
+GSE4302,GSM98152,06SAGEA,asthma_unspecified,unknown,-0.5226757415708708,3,1.0,type2_concordance_validation
+GSE4302,GSM98153,09SAGEA,asthma_unspecified,unknown,0.9456718947990886,3,1.0,type2_concordance_validation
+GSE4302,GSM98154,09SAGEA2,asthma_unspecified,unknown,0.4772043171633154,3,1.0,type2_concordance_validation
+GSE4302,GSM98155,10SAGEA,asthma_unspecified,unknown,-0.25239910964771545,3,1.0,type2_concordance_validation
+GSE4302,GSM98156,10SAGEA2,asthma_unspecified,unknown,-0.5900678262950474,3,1.0,type2_concordance_validation
+GSE4302,GSM98157,11SAGEA2,asthma_unspecified,unknown,0.17969881933343523,3,1.0,type2_concordance_validation
+GSE4302,GSM98158,11SAGEA,asthma_unspecified,unknown,-0.9950715667836576,3,1.0,type2_concordance_validation
+GSE4302,GSM98159,15SAGEA,asthma_unspecified,unknown,0.08078089029762338,3,1.0,type2_concordance_validation
+GSE4302,GSM98160,15SAGEA2,asthma_unspecified,unknown,-0.363001213730659,3,1.0,type2_concordance_validation
+GSE4302,GSM98161,16SAGEA,asthma_unspecified,unknown,-0.8505183602840587,3,1.0,type2_concordance_validation
+GSE4302,GSM98162,16SAGEA2,asthma_unspecified,unknown,-0.3665009701345429,3,1.0,type2_concordance_validation
+GSE4302,GSM98163,18SAGEA,asthma_unspecified,unknown,0.1412056605159159,3,1.0,type2_concordance_validation
+GSE4302,GSM98164,18SAGEA2,asthma_unspecified,unknown,0.2485898182445494,3,1.0,type2_concordance_validation
+GSE4302,GSM98165,19SAGEA2,asthma_unspecified,unknown,-0.240959304640886,3,1.0,type2_concordance_validation
+GSE4302,GSM98166,19SAGEA,asthma_unspecified,unknown,-0.2558526265744037,3,1.0,type2_concordance_validation
+GSE4302,GSM98167,20SAGEA,asthma_unspecified,unknown,-0.16061040210563024,3,1.0,type2_concordance_validation
+GSE4302,GSM98168,20SAGEA2,asthma_unspecified,unknown,0.44492657475866304,3,1.0,type2_concordance_validation
+GSE4302,GSM98169,25SAGEA,asthma_unspecified,unknown,0.011065140543477367,3,1.0,type2_concordance_validation
+GSE4302,GSM98170,25SAGEA2,asthma_unspecified,unknown,0.6830814044600192,3,1.0,type2_concordance_validation
+GSE4302,GSM98171,27SAGEA,asthma_unspecified,unknown,-0.13984806648458833,3,1.0,type2_concordance_validation
+GSE4302,GSM98172,27SAGEA2,asthma_unspecified,unknown,-0.014161437211221761,3,1.0,type2_concordance_validation
+GSE4302,GSM98173,29SAGEA2,asthma_unspecified,unknown,-0.3222222278241296,3,1.0,type2_concordance_validation
+GSE4302,GSM98174,29SAGEA,asthma_unspecified,unknown,-0.5593431481856471,3,1.0,type2_concordance_validation
+GSE4302,GSM98175,31SAGEA,asthma_unspecified,unknown,-0.08454196610342479,3,1.0,type2_concordance_validation
+GSE4302,GSM98176,31SAGEA2,asthma_unspecified,unknown,0.017495549045761855,3,1.0,type2_concordance_validation
+GSE4302,GSM98177,32SAGEA,asthma_unspecified,unknown,0.117398565538899,3,1.0,type2_concordance_validation
+GSE4302,GSM98178,32SAGEA2,asthma_unspecified,unknown,-0.013411464601724413,3,1.0,type2_concordance_validation
+GSE4302,GSM98179,36SAGEA2,asthma_unspecified,unknown,0.4391354663842468,3,1.0,type2_concordance_validation
+GSE4302,GSM98180,36SAGEA,asthma_unspecified,unknown,0.8527628614214425,3,1.0,type2_concordance_validation
+GSE4302,GSM98181,38SAGEA2,asthma_unspecified,unknown,0.3211661142744638,3,1.0,type2_concordance_validation
+GSE4302,GSM98182,38SAGEA,asthma_unspecified,unknown,0.26365943031421857,3,1.0,type2_concordance_validation
+GSE4302,GSM98183,40SAGEA2,asthma_unspecified,unknown,1.1579353740399263,3,1.0,type2_concordance_validation
+GSE4302,GSM98184,40SAGEA,asthma_unspecified,unknown,0.529395218017749,3,1.0,type2_concordance_validation
+GSE4302,GSM98185,39SAGEA2,asthma_unspecified,unknown,0.9859744095631905,3,1.0,type2_concordance_validation
+GSE4302,GSM98186,39SAGEA,asthma_unspecified,unknown,-0.08746950430881366,3,1.0,type2_concordance_validation
+GSE4302,GSM98187,43SAGEA,asthma_unspecified,unknown,0.26773997367689034,3,1.0,type2_concordance_validation
+GSE4302,GSM98188,43SAGEA2,asthma_unspecified,unknown,0.9669236120524399,3,1.0,type2_concordance_validation
+GSE4302,GSM98189,47SAGEA2,asthma_unspecified,unknown,0.47606449309712895,3,1.0,type2_concordance_validation
+GSE4302,GSM98190,47SAGEA,asthma_unspecified,unknown,-0.42588727914636415,3,1.0,type2_concordance_validation
+GSE4302,GSM98191,41SAGEA2,asthma_unspecified,unknown,0.895608491069383,3,1.0,type2_concordance_validation
+GSE4302,GSM98192,41SAGEA,asthma_unspecified,unknown,0.8277740180898602,3,1.0,type2_concordance_validation
+GSE4302,GSM98193,48SAGEA,asthma_unspecified,unknown,-0.10140618969161715,3,1.0,type2_concordance_validation
+GSE4302,GSM98194,48SAGEA2,asthma_unspecified,unknown,-0.5942869681833675,3,1.0,type2_concordance_validation
+GSE4302,GSM98195,50SageA,asthma_unspecified,unknown,0.29498306722155504,3,1.0,type2_concordance_validation
+GSE4302,GSM98196,50SageA2,asthma_unspecified,unknown,-0.5557354999865255,3,1.0,type2_concordance_validation
+GSE4302,GSM98197,53SageA,asthma_unspecified,unknown,-0.24847059324468587,3,1.0,type2_concordance_validation
+GSE4302,GSM98198,53SageA2,asthma_unspecified,unknown,-0.4441428219808253,3,1.0,type2_concordance_validation
+GSE4302,GSM98199,56SageA2,asthma_unspecified,unknown,-0.7758706406655587,3,1.0,type2_concordance_validation
+GSE4302,GSM98200,56SageA,asthma_unspecified,unknown,-0.6610692943609742,3,1.0,type2_concordance_validation
+GSE4302,GSM98201,55SageA,asthma_unspecified,unknown,0.9511277440450381,3,1.0,type2_concordance_validation
+GSE4302,GSM98202,55SageA2,asthma_unspecified,unknown,-0.5258667942214775,3,1.0,type2_concordance_validation
+GSE4302,GSM98203,57SageA2,asthma_unspecified,unknown,-1.4709353075808569,3,1.0,type2_concordance_validation
+GSE4302,GSM98204,57SageA,asthma_unspecified,unknown,-1.0783402564312652,3,1.0,type2_concordance_validation
+GSE4302,GSM98205,45SMOKES,unknown,unknown,0.5048403697279148,3,1.0,type2_concordance_validation
+GSE4302,GSM98206,09EXPLANTH,control,unknown,0.26521966627817667,3,1.0,type2_concordance_validation
+GSE4302,GSM98207,10EXPLANTH,control,unknown,-0.6043549501406023,3,1.0,type2_concordance_validation
+GSE4302,GSM98208,12GOBMUC2A,asthma_unspecified,unknown,-0.7289168402373812,3,1.0,type2_concordance_validation
+GSE4302,GSM98209,23GOBMUC2H,control,unknown,-0.34550212831290555,3,1.0,type2_concordance_validation
+GSE4302,GSM98210,31GOBMUC2A,asthma_unspecified,unknown,-0.9256335191862832,3,1.0,type2_concordance_validation
+GSE4302,GSM98211,19GOBMUC2H,control,unknown,-0.4008879754734193,3,1.0,type2_concordance_validation
+GSE4302,GSM98212,27GOBMUC2H,control,unknown,-1.2186269971923915,3,1.0,type2_concordance_validation
+GSE4302,GSM98213,26GOBMUC2H,control,unknown,0.12818572812056747,3,1.0,type2_concordance_validation
+GSE4302,GSM98214,28GOBMUC2A,asthma_unspecified,unknown,-0.8216640337593203,3,1.0,type2_concordance_validation
+GSE4302,GSM98215,13GOBMUC2A,asthma_unspecified,unknown,0.3754915669980561,3,1.0,type2_concordance_validation
+GSE4302,GSM98216,18GOBMUC2A,asthma_unspecified,unknown,-0.30024403993913573,3,1.0,type2_concordance_validation
+GSE4302,GSM98217,21GOBMUC2H,control,unknown,-0.34913494772287174,3,1.0,type2_concordance_validation
+GSE4302,GSM98218,34GOBMUC2H,control,unknown,-0.03884837669199537,3,1.0,type2_concordance_validation
+GSE4302,GSM98219,38GOBMUC2H,control,unknown,-0.6151736161170118,3,1.0,type2_concordance_validation
+GSE4302,GSM98220,39GOBMUC2A,asthma_unspecified,unknown,-0.7419765320761957,3,1.0,type2_concordance_validation
+GSE4302,GSM98221,22GOBMUC2H,control,unknown,-1.5458057598877588,3,1.0,type2_concordance_validation
+GSE4302,GSM98222,20GOBMUC2H,control,unknown,1.1153169169610189,3,1.0,type2_concordance_validation
+GSE4302,GSM98223,32GOBMUC2H,control,unknown,0.31537769174692476,3,1.0,type2_concordance_validation
+GSE4302,GSM98224,16GOBMUC2A,asthma_unspecified,unknown,-1.4868737479173033,3,1.0,type2_concordance_validation
+GSE4302,GSM98225,17GOBMUC2H,control,unknown,0.10553771212599757,3,1.0,type2_concordance_validation
+GSE4302,GSM98226,08SAGEA,asthma_unspecified,unknown,0.8912550596417548,3,1.0,type2_concordance_validation
+GSE4302,GSM98227,22SAGEA,asthma_unspecified,unknown,-0.8984632339501967,3,1.0,type2_concordance_validation
+GSE4302,GSM98228,34SAGEA,asthma_unspecified,unknown,0.4256656408171433,3,1.0,type2_concordance_validation
+GSE4302,GSM98229,22SMOKEH,control,unknown,-0.13716418611355571,3,1.0,type2_concordance_validation
+GSE4302,GSM98230,38SMOKEH,control,unknown,-1.0189271860907525,3,1.0,type2_concordance_validation
+GSE4302,GSM98231,31SMOKES,unknown,unknown,1.3625208620282814,3,1.0,type2_concordance_validation
+GSE4302,GSM98232,12SMOKES,unknown,unknown,0.784142854850367,3,1.0,type2_concordance_validation
+GSE4302,GSM98233,17SMOKES,unknown,unknown,1.2173088452080882,3,1.0,type2_concordance_validation
+GSE4302,GSM98234,20SMOKEH,control,unknown,-0.4890284807555397,3,1.0,type2_concordance_validation
+GSE4302,GSM98235,64SmokeH,control,unknown,0.38960999531054896,3,1.0,type2_concordance_validation
+GSE4302,GSM98236,61SMOKEH,control,unknown,-0.5371336838757114,3,1.0,type2_concordance_validation
+GSE4302,GSM98237,18SMOKES,unknown,unknown,0.038077398399745215,3,1.0,type2_concordance_validation
+GSE4302,GSM98238,26SMOKES,unknown,unknown,0.8239065790290004,3,1.0,type2_concordance_validation
+GSE4302,GSM98239,36SMOKEH,control,unknown,0.8947723955781582,3,1.0,type2_concordance_validation
+GSE4302,GSM98240,44SMOKEH,control,unknown,0.42074131284859145,3,1.0,type2_concordance_validation
+GSE4302,GSM98241,57SMOKEH,control,unknown,0.7420008767828276,3,1.0,type2_concordance_validation
+GSE4302,GSM98242,24SMOKEH,control,unknown,0.11263996638496786,3,1.0,type2_concordance_validation
+GSE4302,GSM98243,27SMOKEH,control,unknown,0.33622606879811956,3,1.0,type2_concordance_validation
+GSE4302,GSM98244,33SMOKEH,control,unknown,-0.4109276469486014,3,1.0,type2_concordance_validation
+GSE4302,GSM98245,43SMOKEH,control,unknown,0.6023071163969882,3,1.0,type2_concordance_validation
+GSE4302,GSM98246,47SMOKES,unknown,unknown,1.2710037764325688,3,1.0,type2_concordance_validation
+GSE4302,GSM98247,48SMOKES,unknown,unknown,-0.7857691869502658,3,1.0,type2_concordance_validation
+GSE4302,GSM98248,51SMOKES,unknown,unknown,0.5281264807044243,3,1.0,type2_concordance_validation
+GSE4302,GSM98249,56SMOKES,unknown,unknown,1.1679069583794333,3,1.0,type2_concordance_validation
+GSE4302,GSM98250,10SMOKES,unknown,unknown,0.9479560782997609,3,1.0,type2_concordance_validation
+GSE4302,GSM98251,25SMOKEH,control,unknown,1.2071845638035423,3,1.0,type2_concordance_validation
+GSE4302,GSM98252,46SMOKES,unknown,unknown,0.7674314273112671,3,1.0,type2_concordance_validation
+GSE4302,GSM98253,15SMOKES,unknown,unknown,0.31494033057036724,3,1.0,type2_concordance_validation
+GSE4302,GSM98254,40SMOKEH,control,unknown,0.16353245429246566,3,1.0,type2_concordance_validation
+GSE4302,GSM98255,50SMOKES,unknown,unknown,0.9767528250167204,3,1.0,type2_concordance_validation
+GSE4302,GSM98256,52SMOKES,unknown,unknown,-0.12253584942588558,3,1.0,type2_concordance_validation
+GSE4302,GSM98257,54SMOKES,unknown,unknown,-0.6984966477673037,3,1.0,type2_concordance_validation
+GSE4302,GSM98258,62SmokeH,control,unknown,-0.6374722691022531,3,1.0,type2_concordance_validation
+GSE67472,GSM1647628,"Airway epithelium, asthma sample 01",type2_low,type2_low,-0.22128453375128387,3,1.0,type2_concordance_validation
+GSE67472,GSM1647629,"Airway epithelium, asthma sample 02",type2_high,type2_high,0.43207443222644076,3,1.0,type2_concordance_validation
+GSE67472,GSM1647630,"Airway epithelium, asthma sample 03",type2_low,type2_low,-1.262448306690109,3,1.0,type2_concordance_validation
+GSE67472,GSM1647631,"Airway epithelium, healthy sample 01",control,unknown,0.11062427894178133,3,1.0,type2_concordance_validation
+GSE67472,GSM1647632,"Airway epithelium, asthma sample 04",type2_high,type2_high,-0.11801959272693328,3,1.0,type2_concordance_validation
+GSE67472,GSM1647633,"Airway epithelium, healthy sample 02",control,unknown,0.028045079758041973,3,1.0,type2_concordance_validation
+GSE67472,GSM1647634,"Airway epithelium, healthy sample 03",control,unknown,0.8467855252970969,3,1.0,type2_concordance_validation
+GSE67472,GSM1647635,"Airway epithelium, healthy sample 04",control,unknown,-0.11057016139883874,3,1.0,type2_concordance_validation
+GSE67472,GSM1647636,"Airway epithelium, healthy sample 05",control,unknown,-1.5582274360573916,3,1.0,type2_concordance_validation
+GSE67472,GSM1647637,"Airway epithelium, healthy sample 06",control,unknown,0.1776868365106451,3,1.0,type2_concordance_validation
+GSE67472,GSM1647638,"Airway epithelium, healthy sample 07",control,unknown,0.6226470520929,3,1.0,type2_concordance_validation
+GSE67472,GSM1647639,"Airway epithelium, healthy sample 08",control,unknown,-0.8333318070074384,3,1.0,type2_concordance_validation
+GSE67472,GSM1647640,"Airway epithelium, asthma sample 05",type2_low,type2_low,-0.7082472420530891,3,1.0,type2_concordance_validation
+GSE67472,GSM1647641,"Airway epithelium, asthma sample 06",type2_high,type2_high,-0.6398251093832164,3,1.0,type2_concordance_validation
+GSE67472,GSM1647642,"Airway epithelium, healthy sample 09",control,unknown,0.021777550776098147,3,1.0,type2_concordance_validation
+GSE67472,GSM1647643,"Airway epithelium, healthy sample 10",control,unknown,-0.1314902881620433,3,1.0,type2_concordance_validation
+GSE67472,GSM1647644,"Airway epithelium, healthy sample 11",control,unknown,-0.6640366580731736,3,1.0,type2_concordance_validation
+GSE67472,GSM1647645,"Airway epithelium, asthma sample 07",type2_low,type2_low,-0.5683053896385754,3,1.0,type2_concordance_validation
+GSE67472,GSM1647646,"Airway epithelium, asthma sample 08",type2_low,type2_low,0.06386405785859801,3,1.0,type2_concordance_validation
+GSE67472,GSM1647647,"Airway epithelium, asthma sample 09",type2_low,type2_low,0.5745455232719533,3,1.0,type2_concordance_validation
+GSE67472,GSM1647648,"Airway epithelium, asthma sample 10",type2_high,type2_high,-0.06319788004339022,3,1.0,type2_concordance_validation
+GSE67472,GSM1647649,"Airway epithelium, asthma sample 11",type2_high,type2_high,0.7042432926197519,3,1.0,type2_concordance_validation
+GSE67472,GSM1647650,"Airway epithelium, asthma sample 12",type2_high,type2_high,-0.7093581889415262,3,1.0,type2_concordance_validation
+GSE67472,GSM1647651,"Airway epithelium, asthma sample 13",type2_high,type2_high,-0.5772895658475823,3,1.0,type2_concordance_validation
+GSE67472,GSM1647652,"Airway epithelium, asthma sample 14",type2_high,type2_high,0.8913269786212551,3,1.0,type2_concordance_validation
+GSE67472,GSM1647653,"Airway epithelium, asthma sample 15",type2_high,type2_high,1.2138813454447464,3,1.0,type2_concordance_validation
+GSE67472,GSM1647654,"Airway epithelium, asthma sample 16",type2_low,type2_low,0.19650066610113012,3,1.0,type2_concordance_validation
+GSE67472,GSM1647655,"Airway epithelium, asthma sample 17",type2_high,type2_high,-0.32803368266727717,3,1.0,type2_concordance_validation
+GSE67472,GSM1647656,"Airway epithelium, asthma sample 18",type2_high,type2_high,0.16355767138550698,3,1.0,type2_concordance_validation
+GSE67472,GSM1647657,"Airway epithelium, asthma sample 19",type2_low,type2_low,-0.6653997009911142,3,1.0,type2_concordance_validation
+GSE67472,GSM1647658,"Airway epithelium, asthma sample 20",type2_high,type2_high,0.46422279685363144,3,1.0,type2_concordance_validation
+GSE67472,GSM1647659,"Airway epithelium, asthma sample 21",type2_low,type2_low,-0.3394856465249918,3,1.0,type2_concordance_validation
+GSE67472,GSM1647660,"Airway epithelium, asthma sample 22",type2_high,type2_high,-0.04455503823604908,3,1.0,type2_concordance_validation
+GSE67472,GSM1647661,"Airway epithelium, asthma sample 23",type2_high,type2_high,-0.2882834789026946,3,1.0,type2_concordance_validation
+GSE67472,GSM1647662,"Airway epithelium, asthma sample 24",type2_low,type2_low,0.2065819571553117,3,1.0,type2_concordance_validation
+GSE67472,GSM1647663,"Airway epithelium, asthma sample 25",type2_high,type2_high,-0.31640316257142453,3,1.0,type2_concordance_validation
+GSE67472,GSM1647664,"Airway epithelium, asthma sample 26",type2_high,type2_high,-0.40800470740023664,3,1.0,type2_concordance_validation
+GSE67472,GSM1647665,"Airway epithelium, asthma sample 27",type2_low,type2_low,-0.29065457783649234,3,1.0,type2_concordance_validation
+GSE67472,GSM1647666,"Airway epithelium, asthma sample 28",type2_high,type2_high,0.4880127294001791,3,1.0,type2_concordance_validation
+GSE67472,GSM1647667,"Airway epithelium, asthma sample 29",type2_high,type2_high,0.6908343106088376,3,1.0,type2_concordance_validation
+GSE67472,GSM1647668,"Airway epithelium, asthma sample 30",type2_high,type2_high,0.333562795345482,3,1.0,type2_concordance_validation
+GSE67472,GSM1647669,"Airway epithelium, asthma sample 31",type2_high,type2_high,-0.13094390466121955,3,1.0,type2_concordance_validation
+GSE67472,GSM1647670,"Airway epithelium, asthma sample 32",type2_high,type2_high,0.1849441675435066,3,1.0,type2_concordance_validation
+GSE67472,GSM1647671,"Airway epithelium, asthma sample 33",type2_low,type2_low,1.1144623566580965,3,1.0,type2_concordance_validation
+GSE67472,GSM1647672,"Airway epithelium, asthma sample 34",type2_high,type2_high,0.767039931578111,3,1.0,type2_concordance_validation
+GSE67472,GSM1647673,"Airway epithelium, asthma sample 35",type2_high,type2_high,0.9514984098818119,3,1.0,type2_concordance_validation
+GSE67472,GSM1647674,"Airway epithelium, asthma sample 36",type2_low,type2_low,-0.1343965105424927,3,1.0,type2_concordance_validation
+GSE67472,GSM1647675,"Airway epithelium, asthma sample 37",type2_high,type2_high,0.046192339550219265,3,1.0,type2_concordance_validation
+GSE67472,GSM1647676,"Airway epithelium, asthma sample 38",type2_high,type2_high,-1.2903263886964969,3,1.0,type2_concordance_validation
+GSE67472,GSM1647677,"Airway epithelium, healthy sample 12",control,unknown,-0.43060496913084484,3,1.0,type2_concordance_validation
+GSE67472,GSM1647678,"Airway epithelium, healthy sample 13",control,unknown,0.8343579103509224,3,1.0,type2_concordance_validation
+GSE67472,GSM1647679,"Airway epithelium, healthy sample 14",control,unknown,0.30912227734511477,3,1.0,type2_concordance_validation
+GSE67472,GSM1647680,"Airway epithelium, healthy sample 15",control,unknown,-0.3489764884285505,3,1.0,type2_concordance_validation
+GSE67472,GSM1647681,"Airway epithelium, healthy sample 16",control,unknown,0.8329325508413358,3,1.0,type2_concordance_validation
+GSE67472,GSM1647682,"Airway epithelium, healthy sample 17",control,unknown,-0.7828627522349162,3,1.0,type2_concordance_validation
+GSE67472,GSM1647683,"Airway epithelium, healthy sample 18",control,unknown,0.28825812108447474,3,1.0,type2_concordance_validation
+GSE67472,GSM1647684,"Airway epithelium, healthy sample 19",control,unknown,0.762721672508989,3,1.0,type2_concordance_validation
+GSE67472,GSM1647685,"Airway epithelium, healthy sample 20",control,unknown,0.24225548494224092,3,1.0,type2_concordance_validation
+GSE67472,GSM1647686,"Airway epithelium, healthy sample 21",control,unknown,1.0745716520110422,3,1.0,type2_concordance_validation
+GSE67472,GSM1647687,"Airway epithelium, healthy sample 22",control,unknown,-0.10519648626126761,3,1.0,type2_concordance_validation
+GSE67472,GSM1647688,"Airway epithelium, healthy sample 23",control,unknown,-0.9012528919231295,3,1.0,type2_concordance_validation
+GSE67472,GSM1647689,"Airway epithelium, healthy sample 24",control,unknown,0.5618840755027072,3,1.0,type2_concordance_validation
+GSE67472,GSM1647690,"Airway epithelium, healthy sample 25",control,unknown,-1.1694391344978625,3,1.0,type2_concordance_validation
+GSE67472,GSM1647691,"Airway epithelium, healthy sample 26",control,unknown,-0.30893777082327706,3,1.0,type2_concordance_validation
+GSE67472,GSM1647692,"Airway epithelium, healthy sample 27",control,unknown,-0.5479123113306436,3,1.0,type2_concordance_validation
+GSE67472,GSM1647693,"Airway epithelium, healthy sample 28",control,unknown,-0.35838617719573884,3,1.0,type2_concordance_validation
+GSE67472,GSM1647694,"Airway epithelium, healthy sample 29",control,unknown,0.14149570807642406,3,1.0,type2_concordance_validation
+GSE67472,GSM1647695,"Airway epithelium, asthma sample 39",type2_high,type2_high,-0.10643592827473129,3,1.0,type2_concordance_validation
+GSE67472,GSM1647696,"Airway epithelium, asthma sample 40",type2_high,type2_high,-0.20175876010670532,3,1.0,type2_concordance_validation
+GSE67472,GSM1647697,"Airway epithelium, asthma sample 41",type2_high,type2_high,-0.0794619987350617,3,1.0,type2_concordance_validation
+GSE67472,GSM1647698,"Airway epithelium, asthma sample 42",type2_high,type2_high,0.7682346690488112,3,1.0,type2_concordance_validation
+GSE67472,GSM1647699,"Airway epithelium, asthma sample 43",type2_high,type2_high,0.13969180382930238,3,1.0,type2_concordance_validation
+GSE67472,GSM1647700,"Airway epithelium, asthma sample 44",type2_low,type2_low,0.7706118029768768,3,1.0,type2_concordance_validation
+GSE67472,GSM1647701,"Airway epithelium, healthy sample 30",control,unknown,0.2755558877075009,3,1.0,type2_concordance_validation
+GSE67472,GSM1647702,"Airway epithelium, healthy sample 31",control,unknown,0.756267324240654,3,1.0,type2_concordance_validation
+GSE67472,GSM1647703,"Airway epithelium, asthma sample 45",type2_high,type2_high,1.1913846863408215,3,1.0,type2_concordance_validation
+GSE67472,GSM1647704,"Airway epithelium, asthma sample 46",type2_low,type2_low,1.0513822876667798,3,1.0,type2_concordance_validation
+GSE67472,GSM1647705,"Airway epithelium, asthma sample 47",type2_high,type2_high,0.06890465783317339,3,1.0,type2_concordance_validation
+GSE67472,GSM1647706,"Airway epithelium, asthma sample 48",type2_high,type2_high,-0.23565631736939183,3,1.0,type2_concordance_validation
+GSE67472,GSM1647707,"Airway epithelium, asthma sample 49",type2_low,type2_low,-0.439755586700024,3,1.0,type2_concordance_validation
+GSE67472,GSM1647708,"Airway epithelium, asthma sample 50",type2_low,type2_low,-1.156380090254768,3,1.0,type2_concordance_validation
+GSE67472,GSM1647709,"Airway epithelium, healthy sample 32",control,unknown,-1.4489500246870122,3,1.0,type2_concordance_validation
+GSE67472,GSM1647710,"Airway epithelium, healthy sample 33",control,unknown,-0.3533009059046092,3,1.0,type2_concordance_validation
+GSE67472,GSM1647711,"Airway epithelium, healthy sample 34",control,unknown,0.15019717184747164,3,1.0,type2_concordance_validation
+GSE67472,GSM1647712,"Airway epithelium, healthy sample 35",control,unknown,-0.13739883579163384,3,1.0,type2_concordance_validation
+GSE67472,GSM1647713,"Airway epithelium, healthy sample 36",control,unknown,0.7365069278571083,3,1.0,type2_concordance_validation
+GSE67472,GSM1647714,"Airway epithelium, healthy sample 37",control,unknown,-0.2741586212125776,3,1.0,type2_concordance_validation
+GSE67472,GSM1647715,"Airway epithelium, healthy sample 38",control,unknown,-0.886615043792089,3,1.0,type2_concordance_validation
+GSE67472,GSM1647716,"Airway epithelium, asthma sample 51",type2_high,type2_high,0.8882843426529128,3,1.0,type2_concordance_validation
+GSE67472,GSM1647717,"Airway epithelium, asthma sample 52",type2_high,type2_high,0.08719238159089894,3,1.0,type2_concordance_validation
+GSE67472,GSM1647718,"Airway epithelium, healthy sample 39",control,unknown,0.4349847272428607,3,1.0,type2_concordance_validation
+GSE67472,GSM1647719,"Airway epithelium, healthy sample 40",control,unknown,-0.6145345034119578,3,1.0,type2_concordance_validation
+GSE67472,GSM1647720,"Airway epithelium, healthy sample 41",control,unknown,-0.19658690860441216,3,1.0,type2_concordance_validation
+GSE67472,GSM1647721,"Airway epithelium, asthma sample 53",type2_low,type2_low,0.1752420075798827,3,1.0,type2_concordance_validation
+GSE67472,GSM1647722,"Airway epithelium, asthma sample 54",type2_high,type2_high,1.2684425522612326,3,1.0,type2_concordance_validation
+GSE67472,GSM1647723,"Airway epithelium, asthma sample 55",type2_low,type2_low,0.1630328301284816,3,1.0,type2_concordance_validation
+GSE67472,GSM1647724,"Airway epithelium, asthma sample 56",type2_high,type2_high,-0.5360329510403986,3,1.0,type2_concordance_validation
+GSE67472,GSM1647725,"Airway epithelium, asthma sample 57",type2_high,type2_high,0.3454406292224226,3,1.0,type2_concordance_validation
+GSE67472,GSM1647726,"Airway epithelium, asthma sample 58",type2_low,type2_low,-0.637887718197016,3,1.0,type2_concordance_validation
+GSE67472,GSM1647727,"Airway epithelium, healthy sample 42",control,unknown,-0.6190913450813543,3,1.0,type2_concordance_validation
+GSE67472,GSM1647728,"Airway epithelium, healthy sample 43",control,unknown,-1.0563159023747215,3,1.0,type2_concordance_validation
+GSE67472,GSM1647729,"Airway epithelium, asthma sample 59",type2_low,type2_low,0.4041409065958275,3,1.0,type2_concordance_validation
+GSE67472,GSM1647730,"Airway epithelium, asthma sample 60",type2_low,type2_low,-0.7128841692983855,3,1.0,type2_concordance_validation
+GSE67472,GSM1647731,"Airway epithelium, asthma sample 61",type2_high,type2_high,0.8154867293396991,3,1.0,type2_concordance_validation
+GSE67472,GSM1647732,"Airway epithelium, asthma sample 62",type2_high,type2_high,0.21539768735999573,3,1.0,type2_concordance_validation
+GSE41861,GSM1026433,NS_AA-003,mild_moderate_asthma,unknown,-0.05197058891014258,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026434,NS_AA-004,mild_moderate_asthma,unknown,0.37738497906595864,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026435,NS_AA-009,control,unknown,0.6187561816060921,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026436,NS_AA-010,control,unknown,-0.8995091953459395,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026437,NS_AA-012,severe_asthma,unknown,-0.058075562297611315,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026438,NS_AA-014,severe_asthma,unknown,0.6535708835601641,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026439,NS_AA-018,severe_asthma,unknown,0.5009258085125916,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026440,NS_AA-019,mild_moderate_asthma,unknown,0.19635660858463777,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026441,NS_AA-020,mild_moderate_asthma,unknown,0.3818716108353674,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026442,NS_AA-021,mild_moderate_asthma,unknown,0.6361220153986086,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026443,NS_AA-022,mild_moderate_asthma,unknown,0.6393881971976226,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026444,NS_AA-023,mild_moderate_asthma,unknown,0.20902785280825767,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026445,NS_AA-024,mild_moderate_asthma,unknown,0.17237492806096455,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026446,NS_AA-025,mild_moderate_asthma,unknown,-0.36870849018010615,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026447,NS_AA-026,mild_moderate_asthma,unknown,-0.9926498687613495,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026448,NS_AA-028,mild_moderate_asthma,unknown,0.5564553851904185,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026449,NS_AA-029,mild_moderate_asthma,unknown,-0.3451622934012375,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026450,NS_AA-031,control,unknown,-0.8120434896038752,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026451,NS_AA-032,control,unknown,0.19766008056811415,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026452,NS_AA-034,mild_moderate_asthma,unknown,-0.8932197699052361,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026453,NS_AA-035,control,unknown,0.13353262155030143,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026454,NS_AA-037,control,unknown,0.20277123641351216,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026455,NS_AA-038,mild_moderate_asthma,unknown,0.39605901427713347,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026456,NS_AA-039,control,unknown,0.7841710884144343,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026457,NS_AA-040,control,unknown,-0.3162376060904095,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026458,NS_AA-041,mild_moderate_asthma,unknown,-0.9227043872681847,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026459,NS_AA-042,mild_moderate_asthma,unknown,-1.6796456973232263,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026460,NS_AA-043,control,unknown,-0.5375536451309925,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026461,NS_AA-044,mild_moderate_asthma,unknown,0.06133299221905649,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026462,NS_AA-045,control,unknown,1.1049976758255353,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026463,NS_AA-046,control,unknown,0.5605656719236206,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026464,NS_AA-047,control,unknown,0.48497718178922006,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026465,NS_AA-051,control,unknown,-0.5579599403563938,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026466,NS_AA-052,mild_moderate_asthma,unknown,0.8454195153448113,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026467,NS_AA-054,control,unknown,-1.1985733766548332,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026468,NS_AA-055,mild_moderate_asthma,unknown,0.7699448976430068,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026469,NS_AA-056,severe_asthma,unknown,0.17297082476179812,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026470,NS_AA-057,control,unknown,0.44612692839069895,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026471,NS_AA-058,severe_asthma,unknown,-0.34745460459840505,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026472,NS_AA-059,control,unknown,0.8836600254677144,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026473,NS_AA-064,control,unknown,0.5714294985802173,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026474,NS_AA-065,mild_moderate_asthma,unknown,0.2296012570538782,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026475,NS_AA-074,mild_moderate_asthma,unknown,-1.1157725216741523,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026476,NS_AA-077,mild_moderate_asthma,unknown,0.23817911989065155,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026477,NS_AA-082,mild_moderate_asthma,unknown,1.5116885710236652,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026478,NS_AA-083,mild_moderate_asthma,unknown,-0.27301393058132434,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026479,NS_AA-084,mild_moderate_asthma,unknown,-1.4780550633806768,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026480,NS_AA-086,mild_moderate_asthma,unknown,-0.9014009394135535,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026481,NS_AA-087,mild_moderate_asthma,unknown,0.3903344375695375,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026482,NS_AA-088,mild_moderate_asthma,unknown,-0.11164818391690878,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026483,NS_AA-089,mild_moderate_asthma,unknown,0.49282563525588113,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026484,NS_AA-090,mild_moderate_asthma,unknown,-0.20880326728082557,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026485,NS_AA-092,mild_moderate_asthma,unknown,-0.4463918966831195,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026486,NS_AA-093,mild_moderate_asthma,unknown,0.19430455666958324,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026487,NS_AA-094,mild_moderate_asthma,unknown,-0.1922121108403273,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026488,NS_AA-095,mild_moderate_asthma,unknown,-0.3547041347553774,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026489,NS_AA-096,mild_moderate_asthma,unknown,-0.05439831326166056,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026490,LAE_AA-002,mild_moderate_asthma,unknown,0.2908463588702999,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026491,LAE_AA-003,mild_moderate_asthma,unknown,-0.06740687092181645,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026492,LAE_AA-004,mild_moderate_asthma,unknown,0.20497210156630916,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026493,LAE_AA-005,control,unknown,-0.12265983195550563,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026494,LAE_AA-006,control,unknown,0.27823009454153275,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026495,LAE_AA-007,control,unknown,0.05946547483017417,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026496,LAE_AA-008,mild_moderate_asthma,unknown,0.055134679714935166,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026497,LAE_AA-009,control,unknown,0.16799784797795655,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026498,LAE_AA-010,control,unknown,0.0059320021487869745,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026499,LAE_AA-012,severe_asthma,unknown,0.38862777467353626,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026500,LAE_AA-013,mild_moderate_asthma,unknown,-0.1917822133750926,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026501,LAE_AA-014,severe_asthma,unknown,0.08864439395526165,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026502,LAE_AA-015,control,unknown,0.5489088806441403,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026503,LAE_AA-016,control,unknown,0.34949675003310016,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026504,LAE_AA-017,mild_moderate_asthma,unknown,0.7202793227879033,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026505,LAE_AA-018,severe_asthma,unknown,-0.2524765070550477,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026506,LAE_AA-019,mild_moderate_asthma,unknown,-0.6538652783540312,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026507,LAE_AA-020,mild_moderate_asthma,unknown,0.6817013518959966,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026508,LAE_AA-021,mild_moderate_asthma,unknown,0.6899844491529764,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026509,LAE_AA-022,mild_moderate_asthma,unknown,0.1986504042177577,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026510,LAE_AA-023,mild_moderate_asthma,unknown,0.33544416305848496,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026511,LAE_AA-024,mild_moderate_asthma,unknown,0.1901180536978558,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026512,LAE_AA-025,mild_moderate_asthma,unknown,0.055319367627081485,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026513,LAE_AA-026,mild_moderate_asthma,unknown,-0.19585111142821873,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026514,LAE_AA-028,mild_moderate_asthma,unknown,-0.6302559921144564,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026515,LAE_AA-029,mild_moderate_asthma,unknown,-0.18163514090310753,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026516,LAE_AA-030,control,unknown,-0.04781669784166565,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026517,LAE_AA-031,control,unknown,0.06552432584436452,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026518,LAE_AA-032,control,unknown,0.43238894725430793,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026519,LAE_AA-034,mild_moderate_asthma,unknown,-0.4421783908780889,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026520,LAE_AA-035,control,unknown,-0.20256524258360828,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026521,LAE_AA-037,control,unknown,-0.20072007460192523,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026522,LAE_AA-038,mild_moderate_asthma,unknown,-0.20469271455209748,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026523,LAE_AA-039,control,unknown,0.31477126846347575,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026524,LAE_AA-040,control,unknown,0.10295395348513559,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026525,LAE_AA-041,mild_moderate_asthma,unknown,-0.36240778862723516,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026526,LAE_AA-042,mild_moderate_asthma,unknown,-0.02304436664960215,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026527,LAE_AA-043,control,unknown,-0.04176236437843125,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026528,LAE_AA-044,mild_moderate_asthma,unknown,0.5041529230921223,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026529,LAE_AA-045,control,unknown,0.3966399614781467,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026530,LAE_AA-046,control,unknown,0.3550263041779916,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026531,LAE_AA-047,control,unknown,-0.4127485843975684,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026532,LAE_AA-048,control,unknown,-0.09729686999339242,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026533,LAE_AA-049,mild_moderate_asthma,unknown,-0.11545361216126167,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026534,LAE_AA-051,control,unknown,-0.6757686492041662,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026535,LAE_AA-052,mild_moderate_asthma,unknown,0.27508691153168563,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026536,LAE_AA-053,control,unknown,-0.9809521892565133,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026537,LAE_AA-054,control,unknown,0.04694404470531843,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026538,LAE_AA-055,mild_moderate_asthma,unknown,0.331782634841301,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026539,LAE_AA-056,severe_asthma,unknown,0.3451057857025539,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026540,LAE_AA-057,control,unknown,0.414599943565962,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026541,LAE_AA-058,severe_asthma,unknown,0.5154414768475687,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026542,LAE_AA-059,control,unknown,0.5532591285021347,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026543,LAE_AA-062,control,unknown,0.7680656765474193,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026544,LAE_AA-063,control,unknown,0.3694858964741208,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026545,LAE_AA-064,control,unknown,-0.1280741204759013,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026546,LAE_AA-065,mild_moderate_asthma,unknown,0.2846203927987206,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026547,LAE_AA-066,mild_moderate_asthma,unknown,0.2216054784315573,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026548,LAE_AA-067,mild_moderate_asthma,unknown,-0.04067199213350122,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026549,LAE_AA-068,control,unknown,-0.5837953285783697,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026550,LAE_AA-069,control,unknown,0.02985654288192748,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026551,LAE_AA-070,mild_moderate_asthma,unknown,0.07198065493958633,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026552,LAE_AA-073,control,unknown,0.31303093692478984,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026553,LAE_AA-074,mild_moderate_asthma,unknown,-0.3526785417574327,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026554,LAE_AA-076,mild_moderate_asthma,unknown,0.23270128856147984,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026555,LAE_AA-077,mild_moderate_asthma,unknown,-0.12121116750578807,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026556,LAE_AA-079,mild_moderate_asthma,unknown,-0.5921883776914681,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026557,LAE_AA-080,mild_moderate_asthma,unknown,-1.1223805681619414,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026558,LAE_AA-082,mild_moderate_asthma,unknown,-0.8399813625059954,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026559,LAE_AA-085,mild_moderate_asthma,unknown,-0.6603120172917806,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026560,LAE_AA-086,mild_moderate_asthma,unknown,-0.9620096864755431,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026561,LAE_AA-087,mild_moderate_asthma,unknown,0.11563466143255703,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026562,LAE_AA-088,mild_moderate_asthma,unknown,-0.10945828664333505,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026563,LAE_AA-090,mild_moderate_asthma,unknown,-0.43350412349342915,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026564,LAE_AA-091,mild_moderate_asthma,unknown,-0.00294562209647505,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026565,LAE_AA-092,mild_moderate_asthma,unknown,-0.004241404569597966,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026566,LAE_AA-093,mild_moderate_asthma,unknown,-0.47671294224341704,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026567,LAE_AA-094,mild_moderate_asthma,unknown,0.3844016952977039,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026568,LAE_AA-095,mild_moderate_asthma,unknown,-0.3052417321231594,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026569,LAE_AA-096,mild_moderate_asthma,unknown,0.08136090847816398,3,1.0,upper_lower_airway_type2_validation
+GSE41861,GSM1026570,LAE_AA-097,mild_moderate_asthma,unknown,-0.49434585251095636,3,1.0,upper_lower_airway_type2_validation
+GSE152004,GSM4594795,HR1005,asthma_unspecified,unknown,-0.09176951599935212,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594796,HR1006,asthma_unspecified,unknown,1.297620112869011,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594797,HR1009,asthma_unspecified,unknown,0.16805978964425225,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594798,HR1010,asthma_unspecified,unknown,-0.19786389357925138,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594799,HR1012,asthma_unspecified,unknown,0.12693418443556095,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594800,HR1016,asthma_unspecified,unknown,-0.3764862333508599,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594801,HR1038,asthma_unspecified,unknown,1.0210577439740767,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594802,HR1046,asthma_unspecified,unknown,-0.07382185509518274,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594803,HR1065,asthma_unspecified,unknown,-0.46949786629173257,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594804,HR1082,asthma_unspecified,unknown,0.2500870726478718,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594805,HR1089,asthma_unspecified,unknown,-1.0197740048638975,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594806,HR1100,asthma_unspecified,unknown,0.142284079987713,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594807,HR1111,asthma_unspecified,unknown,0.8750297875433125,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594808,HR1112,asthma_unspecified,unknown,-0.1761603430058943,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594809,HR1114,asthma_unspecified,unknown,0.11547350440759112,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594810,HR1115,asthma_unspecified,unknown,-0.005327124493376041,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594811,HR1117,asthma_unspecified,unknown,-0.26560497142420925,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594812,HR1124,asthma_unspecified,unknown,-0.7830892944338069,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594813,HR1149,asthma_unspecified,unknown,-0.3021289748190668,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594814,HR1156,asthma_unspecified,unknown,-0.6688334505903043,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594815,HR1159,asthma_unspecified,unknown,0.5674383818077063,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594816,HR1160,asthma_unspecified,unknown,-0.9661251748417395,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594817,HR1168,asthma_unspecified,unknown,0.7631807893179214,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594818,HR1169,asthma_unspecified,unknown,-0.008180251225888335,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594819,HR1170,asthma_unspecified,unknown,0.46634484667619963,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594820,HR1171,asthma_unspecified,unknown,0.08222022122212362,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594821,HR1173,asthma_unspecified,unknown,-0.2874415925955957,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594822,HR1179,asthma_unspecified,unknown,0.548365412070091,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594823,HR1180,asthma_unspecified,unknown,0.07765070101461476,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594824,HR1181,asthma_unspecified,unknown,0.7021376238847403,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594825,HR1182,asthma_unspecified,unknown,0.19790111483056547,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594826,HR1184,asthma_unspecified,unknown,-0.22452491362885688,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594827,HR1186,asthma_unspecified,unknown,-0.10829135291414278,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594828,HR1188,asthma_unspecified,unknown,0.9089902720340883,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594829,HR1191,asthma_unspecified,unknown,0.8534669784991408,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594830,HR1192,asthma_unspecified,unknown,0.43321811897380935,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594831,HR1193,asthma_unspecified,unknown,0.32524788457551984,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594832,HR1195,asthma_unspecified,unknown,-0.2247746501189,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594833,HR1197,asthma_unspecified,unknown,-0.13162079065294238,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594834,HR1200,asthma_unspecified,unknown,0.3073988590140228,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594835,HR1204,asthma_unspecified,unknown,0.021690961485797283,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594836,HR1206,asthma_unspecified,unknown,0.6814815375177902,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594837,HR1207,asthma_unspecified,unknown,0.1682607350503523,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594838,HR1208,asthma_unspecified,unknown,-0.7199873301851619,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594839,HR1210,asthma_unspecified,unknown,0.6616695386788637,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594840,HR1213,asthma_unspecified,unknown,1.6551545396193397,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594841,HR1214,asthma_unspecified,unknown,0.9367701503376873,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594842,HR1216,asthma_unspecified,unknown,-0.3254395748572136,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594843,HR1218,asthma_unspecified,unknown,0.8394859638235284,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594844,HR1219,asthma_unspecified,unknown,-0.42736767375274015,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594845,HR1221,asthma_unspecified,unknown,0.326763738667686,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594846,HR1223,asthma_unspecified,unknown,0.2500113771745753,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594847,HR1226,asthma_unspecified,unknown,0.007195424155587733,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594848,HR1227,asthma_unspecified,unknown,0.5583413896490074,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594849,HR1229,asthma_unspecified,unknown,0.10532285605358938,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594850,HR1230,asthma_unspecified,unknown,-0.031008665906514115,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594851,HR1232,asthma_unspecified,unknown,0.5835203237301066,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594852,HR1234,asthma_unspecified,unknown,-0.45409184648118783,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594853,HR1235,asthma_unspecified,unknown,0.2766336381486672,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594854,HR1236,asthma_unspecified,unknown,0.36441221771230675,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594855,HR1239,asthma_unspecified,unknown,-0.5433708993063763,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594856,HR1240,asthma_unspecified,unknown,-0.4903560199425261,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594857,SJ1241,asthma_unspecified,unknown,0.06718342490701312,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594858,HR1244,asthma_unspecified,unknown,-0.09006585483563702,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594859,HR1245,asthma_unspecified,unknown,-0.6988243162524489,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594860,HR1248,asthma_unspecified,unknown,-0.11290406508642299,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594861,HR1250,asthma_unspecified,unknown,-0.26621305786563326,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594862,HR1252,asthma_unspecified,unknown,0.02340565486974497,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594863,HR1259,asthma_unspecified,unknown,0.5607461563152006,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594864,HR1260,asthma_unspecified,unknown,0.5428979352232618,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594865,HR1262,asthma_unspecified,unknown,0.5904434677717876,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594866,HR1269,asthma_unspecified,unknown,0.5255223172248412,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594867,HR1272,asthma_unspecified,unknown,0.04669217282948116,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594868,HR1273,asthma_unspecified,unknown,0.9851503900787089,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594869,HR1277,asthma_unspecified,unknown,-0.1899802177305173,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594870,HR1283,asthma_unspecified,unknown,-0.4697675523995926,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594871,HR1286,asthma_unspecified,unknown,-0.9529252770141712,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594872,HR1287,asthma_unspecified,unknown,-0.8162963167329774,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594873,HR1288,asthma_unspecified,unknown,-0.3386249344210727,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594874,HR1289,asthma_unspecified,unknown,-0.1399104926286359,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594875,HR1292,asthma_unspecified,unknown,0.01704940372458445,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594876,HR1295,asthma_unspecified,unknown,-0.04758381050560411,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594877,HR1298,asthma_unspecified,unknown,-0.8993163944880006,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594878,HR1300,asthma_unspecified,unknown,0.26228322801071186,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594879,HR1302,asthma_unspecified,unknown,-0.8778852980765893,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594880,HR1308,asthma_unspecified,unknown,0.8552342138866335,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594881,HR1309,asthma_unspecified,unknown,0.21335052296908572,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594882,HR1310,asthma_unspecified,unknown,0.1725758142930426,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594883,HR1315,asthma_unspecified,unknown,-0.03286620772517199,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594884,HR1316,asthma_unspecified,unknown,0.23344144487238286,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594885,HR1319,asthma_unspecified,unknown,0.015396136571620936,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594886,HR1320,asthma_unspecified,unknown,-0.5100607289397345,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594887,HR1363,asthma_unspecified,unknown,-1.2777120058679676,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594888,HR1365,asthma_unspecified,unknown,-0.4754987610058196,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594889,HR1369,asthma_unspecified,unknown,0.08874961808538,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594890,HR1373,asthma_unspecified,unknown,0.1022251379258887,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594891,HR1377,asthma_unspecified,unknown,0.029458449464609737,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594892,HR1379,asthma_unspecified,unknown,0.33637345714479316,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594893,HR1381,asthma_unspecified,unknown,0.7775534053873089,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594894,HR1382,asthma_unspecified,unknown,0.45645283281681465,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594895,HR1383,asthma_unspecified,unknown,-0.30152744809648446,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594896,HR1384,asthma_unspecified,unknown,0.10675540274650368,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594897,HR1386,asthma_unspecified,unknown,-0.5406456262804348,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594898,HR1387,asthma_unspecified,unknown,-0.34027554187895054,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594899,HR1389,asthma_unspecified,unknown,0.5074710722887539,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594900,HR1390,asthma_unspecified,unknown,-0.0028152466239648177,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594901,HR1391,asthma_unspecified,unknown,0.8307515938640252,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594902,HR1392,asthma_unspecified,unknown,0.786718246508935,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594903,HR1393,asthma_unspecified,unknown,0.3341084144245856,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594904,HR1394,asthma_unspecified,unknown,0.21821503564016054,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594905,HR1395,asthma_unspecified,unknown,-0.5274663878176435,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594906,HR1396,asthma_unspecified,unknown,-0.05454660725071655,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594907,HR1398,asthma_unspecified,unknown,0.3460802652023763,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594908,HR1400,asthma_unspecified,unknown,0.46624885768591523,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594909,HR1401,asthma_unspecified,unknown,-0.6356168826767477,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594910,HR1402,asthma_unspecified,unknown,-0.07591210826703554,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594911,HR1403,asthma_unspecified,unknown,-1.4617927865007985,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594912,HR1405,asthma_unspecified,unknown,-0.5238020840854033,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594913,HR1406,asthma_unspecified,unknown,-0.13295984363409077,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594914,HR1407,asthma_unspecified,unknown,-0.3006778804836791,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594915,HR1408,asthma_unspecified,unknown,0.3123366390342886,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594916,HR1411,asthma_unspecified,unknown,0.7046218972134916,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594917,HR1413,asthma_unspecified,unknown,-0.5032116092801292,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594918,HR1414,asthma_unspecified,unknown,-0.18267726765505202,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594919,HR1415,asthma_unspecified,unknown,0.23458991322250466,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594920,HR1416,asthma_unspecified,unknown,0.32571517372502296,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594921,HR1421,asthma_unspecified,unknown,0.23457767043655528,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594922,HR1422,asthma_unspecified,unknown,0.5283127830123525,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594923,HR1424,asthma_unspecified,unknown,0.08933394976601909,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594924,HR1425,asthma_unspecified,unknown,-0.24849784007694276,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594925,HR1428,asthma_unspecified,unknown,0.15039316484439466,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594926,HR1435,asthma_unspecified,unknown,0.44828329447055365,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594927,HR1437,asthma_unspecified,unknown,0.36875019991737834,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594928,HR1441,asthma_unspecified,unknown,-0.3524980869500067,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594929,HR1451,asthma_unspecified,unknown,0.34281034148837214,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594930,HR1454,asthma_unspecified,unknown,0.5685678143325976,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594931,HR1455,asthma_unspecified,unknown,-0.7341055851979105,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594932,HR1458,asthma_unspecified,unknown,-0.8526578926218153,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594933,HR1459,asthma_unspecified,unknown,0.1553627682434713,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594934,HR1460,asthma_unspecified,unknown,-0.06677321258574127,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594935,HR1461,asthma_unspecified,unknown,-0.2990042292999722,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594936,HR1464,asthma_unspecified,unknown,-0.09956265691198059,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594937,HR1469,asthma_unspecified,unknown,0.7157693973502957,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594938,HR1474,asthma_unspecified,unknown,-0.25062823003404994,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594939,HR1475,asthma_unspecified,unknown,0.5741800816225446,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594940,HR1482,asthma_unspecified,unknown,0.17830540549245133,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594941,HR1485,asthma_unspecified,unknown,0.5433404097511032,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594942,HR1487,asthma_unspecified,unknown,0.03568721574891629,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594943,HR1489,asthma_unspecified,unknown,0.4417761273435021,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594944,HR1490,asthma_unspecified,unknown,-0.8308823972853578,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594945,HR1551,asthma_unspecified,unknown,0.41077334158068585,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594946,HR1552,asthma_unspecified,unknown,-0.612498519876691,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594947,HR1554,asthma_unspecified,unknown,0.12346185919056989,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594948,HR1600,asthma_unspecified,unknown,0.3448698853788364,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594949,HR1601,asthma_unspecified,unknown,0.16769523052057078,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594950,HR1602,asthma_unspecified,unknown,-0.6129580084676559,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594951,HR1603,asthma_unspecified,unknown,-0.48192726788747975,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594952,HR1604,asthma_unspecified,unknown,-0.17490234897255733,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594953,HR1605,asthma_unspecified,unknown,0.2962139446907106,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594954,HR1606,asthma_unspecified,unknown,-0.7272287233534316,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594955,HR1607,asthma_unspecified,unknown,-0.4436170611491678,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594956,HR1609,asthma_unspecified,unknown,-0.20166796211592078,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594957,HR1610,asthma_unspecified,unknown,-0.23702668240650074,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594958,HR1611,asthma_unspecified,unknown,-1.194987384882359,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594959,HR1612,asthma_unspecified,unknown,0.18321615821618323,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594960,HR1613,asthma_unspecified,unknown,0.5376589420868341,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594961,HR1614,asthma_unspecified,unknown,-0.023045569463545523,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594962,HR1615,asthma_unspecified,unknown,0.1769553596741278,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594963,HR1616,asthma_unspecified,unknown,0.12042717530729095,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594964,HR1617,asthma_unspecified,unknown,-0.36612473641528537,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594965,HR1618,asthma_unspecified,unknown,-0.294659724196791,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594966,HR1619,asthma_unspecified,unknown,0.35656710494725835,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594967,HR1620,asthma_unspecified,unknown,-0.10443012362974276,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594968,HR1621,asthma_unspecified,unknown,0.5273707398579736,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594969,HR1622,asthma_unspecified,unknown,-0.3040344076664614,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594970,HR1623,asthma_unspecified,unknown,0.451908563731612,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594971,HR1624,asthma_unspecified,unknown,-0.6265911474900655,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594972,HR1625,asthma_unspecified,unknown,-0.1934330183726137,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594973,HR1626,asthma_unspecified,unknown,0.4143428469986901,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594974,HR1627,asthma_unspecified,unknown,0.006909792508232389,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594975,HR1628,asthma_unspecified,unknown,-0.8946733069378268,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594976,HR1629,asthma_unspecified,unknown,0.12857488067504733,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594977,HR1630,asthma_unspecified,unknown,-0.04889390321257636,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594978,HR1631,asthma_unspecified,unknown,0.5400266609028157,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594979,HR1632,asthma_unspecified,unknown,0.27300740125397044,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594980,HR1633,asthma_unspecified,unknown,-0.1257928291866644,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594981,HR1634,asthma_unspecified,unknown,0.14952616943166938,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594982,HR1635,asthma_unspecified,unknown,-0.8129109324419415,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594983,HR1636,asthma_unspecified,unknown,0.1989606226548747,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594984,HR1637,asthma_unspecified,unknown,-0.5728874725795056,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594985,HR1639,asthma_unspecified,unknown,-0.8936255732867187,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594986,HR1640,asthma_unspecified,unknown,0.3118270428367093,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594987,HR1641,asthma_unspecified,unknown,0.7641904200827461,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594988,HR1642,asthma_unspecified,unknown,-0.03983915909935909,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594989,HR1643,asthma_unspecified,unknown,-0.14138602417975582,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594990,HR1644,asthma_unspecified,unknown,0.5755966018264784,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594991,HR1645,asthma_unspecified,unknown,0.6724449351604472,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594992,HR1646,asthma_unspecified,unknown,0.10336789570217746,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594993,HR1647,asthma_unspecified,unknown,0.7555352071419695,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594994,HR1649,asthma_unspecified,unknown,-0.2430281075087809,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594995,HR1650,asthma_unspecified,unknown,-0.1074878833924585,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594996,HR1651,asthma_unspecified,unknown,-0.3199160215085069,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594997,HR1652,asthma_unspecified,unknown,0.8955057227785942,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594998,HR1653,asthma_unspecified,unknown,-0.8210815793401748,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4594999,HR1654,asthma_unspecified,unknown,0.8964998523779761,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595000,HR1656,asthma_unspecified,unknown,-0.0545202870649584,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595001,HR1657,asthma_unspecified,unknown,1.0421437729623462,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595002,HR1658,asthma_unspecified,unknown,0.5289925749627016,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595003,HR1659,asthma_unspecified,unknown,-0.09368236795353076,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595004,HR1660,asthma_unspecified,unknown,0.33343665400454175,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595005,HR1661,asthma_unspecified,unknown,0.15365296050276211,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595006,HR1662,asthma_unspecified,unknown,-1.0413046234522272,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595007,HR1663,asthma_unspecified,unknown,0.42353764450592263,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595008,HR1664,asthma_unspecified,unknown,-0.6155270798111063,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595009,HR1665,asthma_unspecified,unknown,0.2498138369871974,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595010,HR1666,asthma_unspecified,unknown,0.7080365461327606,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595011,HR1667,asthma_unspecified,unknown,-0.13025270682741755,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595012,HR1668,asthma_unspecified,unknown,0.6710249349666438,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595013,HR1669,asthma_unspecified,unknown,0.01746374713028548,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595014,HR1670,asthma_unspecified,unknown,-0.1654868618870652,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595015,HR1671,asthma_unspecified,unknown,0.23015545932788797,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595016,HR1672,asthma_unspecified,unknown,0.3504171562128389,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595017,HR1673,asthma_unspecified,unknown,0.15942114584545036,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595018,HR1674,asthma_unspecified,unknown,0.08126986858508019,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595019,HR1675,asthma_unspecified,unknown,0.2202459653912446,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595020,HR1676,asthma_unspecified,unknown,-0.4688880148310374,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595021,HR1677,asthma_unspecified,unknown,0.7131054348260145,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595022,HR1678,asthma_unspecified,unknown,0.07466696254821496,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595023,HR1679,asthma_unspecified,unknown,-0.8716856396890353,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595024,HR1680,asthma_unspecified,unknown,0.375572264089048,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595025,HR1681,asthma_unspecified,unknown,-0.35113431028362624,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595026,HR1682,asthma_unspecified,unknown,-0.2445121146239828,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595027,HR1683,asthma_unspecified,unknown,0.07442421597598836,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595028,HR1684,asthma_unspecified,unknown,-0.5855705953858891,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595029,HR1686,asthma_unspecified,unknown,0.06653244137752858,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595030,HR1687,asthma_unspecified,unknown,-0.8501407460406337,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595031,HR1688,asthma_unspecified,unknown,0.31028587719930106,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595032,HR1689,asthma_unspecified,unknown,0.1460992581310759,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595033,HR1690,asthma_unspecified,unknown,-0.28407352633792965,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595034,HR1691,asthma_unspecified,unknown,0.3794678502748503,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595035,HR1692,asthma_unspecified,unknown,-0.250488100357229,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595036,HR1693,asthma_unspecified,unknown,0.26364390012297934,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595037,HR1695,asthma_unspecified,unknown,-0.4105611204936081,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595038,HR1696,asthma_unspecified,unknown,-0.6953629294221,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595039,HR1697,asthma_unspecified,unknown,-0.41585585642062695,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595040,HR1698,asthma_unspecified,unknown,-0.39614730055324654,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595041,HR1699,asthma_unspecified,unknown,-0.2455082723259371,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595042,HR1700,asthma_unspecified,unknown,-0.2802497531905673,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595043,HR1701,asthma_unspecified,unknown,-0.748430166274399,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595044,HR1702,asthma_unspecified,unknown,-0.16233844875588432,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595045,HR1703,asthma_unspecified,unknown,0.6061519606277205,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595046,HR1704,asthma_unspecified,unknown,0.021219308495503204,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595047,HR1705,asthma_unspecified,unknown,0.1474942304565063,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595048,HR1706,asthma_unspecified,unknown,0.6756407140083663,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595049,HR1707,asthma_unspecified,unknown,-0.48600778977891995,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595050,HR1708,asthma_unspecified,unknown,-0.5208851727653218,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595051,HR1709,asthma_unspecified,unknown,-1.1845349989811285,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595052,HR1711,asthma_unspecified,unknown,0.7032818546092479,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595053,HR1712,asthma_unspecified,unknown,-0.24732110389364395,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595054,HR1713,asthma_unspecified,unknown,0.22067314119931958,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595055,HR1714,asthma_unspecified,unknown,0.49851312203345444,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595056,HR1715,asthma_unspecified,unknown,0.5176610399674343,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595057,HR1716,asthma_unspecified,unknown,0.28296287633105527,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595058,HR1717,asthma_unspecified,unknown,0.026240377293096362,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595059,HR1718,asthma_unspecified,unknown,-0.1422235171555076,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595060,HR1719,asthma_unspecified,unknown,0.5004037858612391,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595061,HR1720,asthma_unspecified,unknown,0.265485669556997,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595062,HR1721,asthma_unspecified,unknown,0.07131770224852603,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595063,HR1722,asthma_unspecified,unknown,1.340316661449686,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595064,HR1723,asthma_unspecified,unknown,-0.3449904566563191,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595065,HR1724,asthma_unspecified,unknown,-0.523481540876253,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595066,HR1725,asthma_unspecified,unknown,0.6648680988916323,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595067,HR1726,asthma_unspecified,unknown,0.7249258688671367,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595068,HR1727,asthma_unspecified,unknown,0.1086420627041474,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595069,HR1728,asthma_unspecified,unknown,0.25681517070625565,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595070,HR1729,asthma_unspecified,unknown,0.4454261420209402,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595071,HR1730,asthma_unspecified,unknown,0.7192273720081078,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595072,HR1731,asthma_unspecified,unknown,0.3653396520971946,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595073,HR1732,asthma_unspecified,unknown,-0.294430225713335,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595074,HR1733,asthma_unspecified,unknown,-0.31653445740029923,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595075,HR1734,asthma_unspecified,unknown,0.9692938041389265,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595076,HR1735,asthma_unspecified,unknown,0.999205921838044,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595077,HR1736,asthma_unspecified,unknown,1.0329907532997369,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595078,HR1737,asthma_unspecified,unknown,0.9161202662834195,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595079,HR1738,asthma_unspecified,unknown,0.5649287759140937,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595080,HR1739,asthma_unspecified,unknown,0.5626407371045163,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595081,HR1740,asthma_unspecified,unknown,0.051558420432384344,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595082,HR1741,asthma_unspecified,unknown,1.3575705114735548,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595083,HR1742,asthma_unspecified,unknown,0.8267484326760656,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595084,HR1743,asthma_unspecified,unknown,1.0201263645048309,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595085,HR1744,asthma_unspecified,unknown,-0.9136019592101977,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595086,HR1745,asthma_unspecified,unknown,-0.3306433775195036,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595087,HR1746,asthma_unspecified,unknown,0.37798507789844843,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595088,HR1747,asthma_unspecified,unknown,0.16866292718535028,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595089,HR1748,asthma_unspecified,unknown,0.5048407706578194,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595090,HR1749,asthma_unspecified,unknown,-1.141511366259336,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595091,HR1750,asthma_unspecified,unknown,0.4164324074669336,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595092,HR1751,asthma_unspecified,unknown,-0.26880509820990844,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595093,HR1752,asthma_unspecified,unknown,0.42116105953279565,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595094,HR1753,asthma_unspecified,unknown,0.3008043959269147,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595095,HR1755,asthma_unspecified,unknown,0.10829164115037604,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595096,HR1756,asthma_unspecified,unknown,0.13005500907852463,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595097,HR1757,asthma_unspecified,unknown,0.7469919119960182,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595098,HR1758,asthma_unspecified,unknown,-0.0009361581995490179,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595099,HR1759,asthma_unspecified,unknown,0.581399295070196,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595100,HR1760,asthma_unspecified,unknown,0.40490179873319193,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595101,HR1761,asthma_unspecified,unknown,0.1442274246781925,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595102,HR1762,asthma_unspecified,unknown,0.24857057434684085,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595103,HR1763,asthma_unspecified,unknown,0.3330791905015994,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595104,HR1764,asthma_unspecified,unknown,-0.6646628888270221,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595105,HR1765,asthma_unspecified,unknown,0.5161161389647921,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595106,HR1766,asthma_unspecified,unknown,0.6068111717544836,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595107,HR1767,asthma_unspecified,unknown,-0.5718607577450427,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595108,HR1768,asthma_unspecified,unknown,0.3172387512861928,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595109,HR1769,asthma_unspecified,unknown,-0.21602339867588985,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595110,HR1770,asthma_unspecified,unknown,0.46640409825955215,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595111,HR1771,asthma_unspecified,unknown,-1.1134107763036942,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595112,HR1772,asthma_unspecified,unknown,0.7926503054630376,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595113,HR1773,asthma_unspecified,unknown,0.20840779932537082,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595114,HR1774,asthma_unspecified,unknown,-0.6568806113176895,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595115,HR1775,asthma_unspecified,unknown,-0.036450687552846084,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595116,HR1776,asthma_unspecified,unknown,-0.09173092778280656,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595117,HR1777,asthma_unspecified,unknown,0.30759423457896407,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595118,HR1778,asthma_unspecified,unknown,0.31966431164819653,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595119,HR1779,asthma_unspecified,unknown,-0.34739476623522725,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595120,HR1780,asthma_unspecified,unknown,0.792582021414541,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595121,HR1781,asthma_unspecified,unknown,0.13107894633410308,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595122,HR1782,asthma_unspecified,unknown,0.6543885643787907,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595123,HR1783,asthma_unspecified,unknown,0.6766887258114558,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595124,HR1784,asthma_unspecified,unknown,-0.5120826094314817,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595125,HR1785,asthma_unspecified,unknown,-0.10314934773291788,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595126,HR1786,asthma_unspecified,unknown,0.049555213083813006,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595127,HR1787,asthma_unspecified,unknown,0.17876421221020347,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595128,HR1788,asthma_unspecified,unknown,-0.511101580312973,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595129,HR1789,asthma_unspecified,unknown,-0.5067736815786549,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595130,HR1790,asthma_unspecified,unknown,0.8823023649275745,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595131,HR1791,asthma_unspecified,unknown,1.0683870300857803,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595132,HR1792,asthma_unspecified,unknown,0.03238519708280464,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595133,HR1793,asthma_unspecified,unknown,0.3561204896507508,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595134,HR1794,asthma_unspecified,unknown,0.9738617126855081,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595135,HR1795,asthma_unspecified,unknown,0.25399732765367716,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595136,HR1796,asthma_unspecified,unknown,0.664711994955672,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595137,HR1798,asthma_unspecified,unknown,0.16734575904282104,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595138,HR1799,asthma_unspecified,unknown,-0.69730491191415,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595139,HR1800,asthma_unspecified,unknown,-0.790198046463258,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595140,HR1801,asthma_unspecified,unknown,1.2281023430176277,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595141,HR1802,asthma_unspecified,unknown,-0.07340906732422771,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595142,HR1804,asthma_unspecified,unknown,-0.4619755147468356,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595143,HR1805,asthma_unspecified,unknown,0.9301319054039862,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595144,HR1806,asthma_unspecified,unknown,0.19157431581088422,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595145,HR1807,asthma_unspecified,unknown,-0.16821249032224442,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595146,HR1808,asthma_unspecified,unknown,-0.7110478173893081,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595147,HR1809,asthma_unspecified,unknown,0.5330727833014302,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595148,HR1810,asthma_unspecified,unknown,0.6380062221812591,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595149,HR1811,asthma_unspecified,unknown,-0.2976598760834443,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595150,HR1812,asthma_unspecified,unknown,0.7991747555402835,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595151,HR1813,asthma_unspecified,unknown,-0.5845157138728041,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595152,HR1814,asthma_unspecified,unknown,0.5520266988011703,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595153,HR1815,asthma_unspecified,unknown,0.6920116548506704,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595154,HR1816,asthma_unspecified,unknown,0.406189538696155,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595155,HR1817,asthma_unspecified,unknown,-0.07444681027838647,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595156,HR1818,asthma_unspecified,unknown,0.6126005317135846,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595157,HR1819,asthma_unspecified,unknown,0.6153863328416627,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595158,HR1820,asthma_unspecified,unknown,-0.764068379421517,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595159,HR1821,asthma_unspecified,unknown,0.10429563017682704,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595160,HR1822,asthma_unspecified,unknown,0.5082427520727479,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595161,HR1823,asthma_unspecified,unknown,-0.011839876659609852,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595162,HR1824,asthma_unspecified,unknown,-0.36045769958551804,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595163,HR1825,asthma_unspecified,unknown,-0.19145881933871942,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595164,HR1826,asthma_unspecified,unknown,0.5638837986763221,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595165,HR1827,asthma_unspecified,unknown,0.0808933657661688,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595166,HR1828,asthma_unspecified,unknown,0.42393137457034563,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595167,HR1829,asthma_unspecified,unknown,-0.8343953637276037,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595168,HR1831,asthma_unspecified,unknown,0.07479500975336549,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595169,HR1832,asthma_unspecified,unknown,0.4532604185025379,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595170,HR1833,asthma_unspecified,unknown,0.12427144941458919,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595171,HR1834,asthma_unspecified,unknown,0.5918512695827481,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595172,HR1835,asthma_unspecified,unknown,-1.0127287994535992,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595173,HR1836,asthma_unspecified,unknown,0.443135901003028,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595174,HR1837,asthma_unspecified,unknown,0.024490659653998954,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595175,HR1838,asthma_unspecified,unknown,0.029012567212419738,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595176,HR1839,asthma_unspecified,unknown,-0.537029122316722,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595177,HR1840,asthma_unspecified,unknown,-0.2546215175484232,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595178,HR1841,asthma_unspecified,unknown,0.1277202030348239,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595179,HR1842,asthma_unspecified,unknown,-0.7782895701618794,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595180,HR1843,asthma_unspecified,unknown,0.543887286151346,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595181,HR1844,asthma_unspecified,unknown,0.18875823797236035,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595182,HR1846,asthma_unspecified,unknown,0.2367978383421664,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595183,HR1847,asthma_unspecified,unknown,-0.9077347023916138,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595184,HR1848,asthma_unspecified,unknown,-0.33516124358042504,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595185,HR1849,asthma_unspecified,unknown,0.7949675323499097,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595186,HR1850,asthma_unspecified,unknown,0.25008549654690304,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595187,HR1851,asthma_unspecified,unknown,1.2341891261895002,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595188,HR1852,asthma_unspecified,unknown,-0.7079224178122502,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595189,HR1854,asthma_unspecified,unknown,0.7918237845394462,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595190,HR1855,asthma_unspecified,unknown,0.3614586634174948,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595191,HR1856,asthma_unspecified,unknown,-0.5400002021045545,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595192,HR1857,asthma_unspecified,unknown,-0.07326980680536728,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595193,HR1858,asthma_unspecified,unknown,-0.16156337581353689,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595194,HR1859,asthma_unspecified,unknown,0.45262586178443326,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595195,HR1860,asthma_unspecified,unknown,-0.8562861545071364,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595196,HR1862,asthma_unspecified,unknown,-0.3487967579799613,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595197,HR1863,asthma_unspecified,unknown,0.29947806626273016,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595198,HR1864,asthma_unspecified,unknown,0.10297251258736513,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595199,HR1865,asthma_unspecified,unknown,0.1577692752415426,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595200,HR1866,asthma_unspecified,unknown,0.22592998090502933,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595201,HR1867,asthma_unspecified,unknown,0.3392805657090669,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595202,HR1868,asthma_unspecified,unknown,0.01565594216927113,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595203,HR1869,asthma_unspecified,unknown,0.2439474685260132,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595204,HR1871,asthma_unspecified,unknown,-0.1477247559330741,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595205,HR1872,asthma_unspecified,unknown,0.11788988719537817,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595206,HR1873,asthma_unspecified,unknown,0.20102963427644763,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595207,HR1874,asthma_unspecified,unknown,-0.033047196746097664,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595208,HR1875,asthma_unspecified,unknown,-0.10570263677904479,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595209,HR1876,asthma_unspecified,unknown,-1.0194456809233936,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595210,HR1877,asthma_unspecified,unknown,0.7219504175158752,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595211,HR1878,asthma_unspecified,unknown,0.24136490006852496,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595212,HR1879,asthma_unspecified,unknown,0.6689234775611176,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595213,HR1880,asthma_unspecified,unknown,-0.07130193539786711,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595214,HR1881,asthma_unspecified,unknown,-0.79873420101335,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595215,HR1882,asthma_unspecified,unknown,0.06477104685540458,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595216,HR1883,asthma_unspecified,unknown,0.5930347683303164,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595217,HR1884,asthma_unspecified,unknown,-0.2893044455746658,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595218,HR5019,control,unknown,-0.4855814937224657,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595219,HR5103,control,unknown,0.4053119422829517,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595220,HR5109,control,unknown,-0.6426407231162367,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595221,HR5111,control,unknown,-0.5684856698701911,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595222,HR5117,asthma_unspecified,unknown,-0.23328780622372292,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595223,HR1212,asthma_unspecified,unknown,-0.06236479404899523,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595224,HR5147,control,unknown,-0.1829159817694471,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595225,HR5148,control,unknown,0.5661052164340076,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595226,HR5165,control,unknown,-0.8663351376905339,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595227,HR5168,control,unknown,-0.3889959482299763,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595228,HR5170,control,unknown,0.1490650341739599,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595229,HR5172,control,unknown,1.019905595381893,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595230,HR5179,asthma_unspecified,unknown,-1.0046602448714925,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595231,HR5206,control,unknown,-0.21390379240213095,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595232,HR5212,control,unknown,-0.4566722481738208,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595233,HR5218,control,unknown,-0.5280458259594059,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595234,HR5236,control,unknown,0.37647229627008355,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595236,HR5238,control,unknown,0.310526299662829,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595238,HR5239,control,unknown,0.26303964512087696,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595240,HR5240,control,unknown,0.1352893771392635,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595242,HR5241,control,unknown,-0.6866904955417855,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595244,HR5243,control,unknown,0.09223063119302177,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595246,HR5244,control,unknown,0.46728520452799743,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595248,HR5245,control,unknown,-0.3382963493102488,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595251,HR5246,control,unknown,-0.03004732929665832,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595252,HR5247,control,unknown,0.5376596077689414,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595253,HR5248,control,unknown,0.15936543355050126,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595254,HR5250,control,unknown,-0.8299502403944885,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595255,HR5253,control,unknown,0.4302338065322313,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595256,HR5255,control,unknown,-0.1799374091261214,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595257,HR5257,control,unknown,0.45046731715446425,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595258,HR5259,control,unknown,-0.44500843760241876,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595259,HR5260,control,unknown,0.6500086595924185,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595260,HR5263,control,unknown,0.03412539010147878,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595261,HR5266,control,unknown,0.2787939726320802,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595262,HR5267,control,unknown,-0.002699407994365114,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595263,HR5270,control,unknown,0.75715538562865,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595264,HR5271,asthma_unspecified,unknown,0.08407151975110916,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595265,HR5272,control,unknown,-0.9387484741924129,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595266,HR5273,asthma_unspecified,unknown,0.11431534758968363,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595267,HR5274,control,unknown,-0.02413945847309007,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595268,HR5275,control,unknown,0.05165003908323659,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595269,HR5276,control,unknown,0.05048586812857519,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595270,HR5277,control,unknown,-0.5151816481323667,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595271,HR5278,control,unknown,-1.1484353042334319,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595272,HR5279,control,unknown,0.4313896324006126,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595273,HR5280,control,unknown,-1.0628052820953846,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595274,HR5282,control,unknown,0.28062026309891014,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595275,HR5283,control,unknown,-0.30171726126938614,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595276,HR5285,control,unknown,-1.0019516637317964,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595277,HR5286,control,unknown,-1.2224615233239184,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595278,HR5287,control,unknown,0.004582032973870313,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595279,HR5289,control,unknown,-0.8011794744466147,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595280,HR5292,control,unknown,-0.743100884359575,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595281,HR5293,control,unknown,-0.48942904050570135,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595282,HR5295,control,unknown,-0.4627248430635634,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595283,HR5296,control,unknown,-0.41202920187456443,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595284,HR5298,asthma_unspecified,unknown,0.3868505733897127,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595285,HR5299,control,unknown,0.05058669628926129,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595286,HR5300,control,unknown,-0.45215253063002186,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595287,HR5301,asthma_unspecified,unknown,-0.35702543018502547,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595288,HR5303,control,unknown,0.6589042300483442,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595289,HR5314,control,unknown,-0.48085811287337105,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595290,HR5316,control,unknown,0.26017411659370365,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595291,HR5317,control,unknown,0.31565608686254504,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595292,HR5318,control,unknown,-0.6402648464001038,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595293,HR5319,control,unknown,-0.20440829853849488,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595294,HR5322,asthma_unspecified,unknown,-0.030244256701188688,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595295,HR5324,control,unknown,-0.11988176420603429,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595296,HR5325,control,unknown,-0.19305930386148162,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595297,HR5333,control,unknown,0.568495454477993,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595298,HR5334,control,unknown,0.42697863869086655,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595299,HR5335,control,unknown,-0.4082129958424852,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595300,HR5336,control,unknown,0.5372754427000948,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595301,HR5337,control,unknown,-0.8652971159268898,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595302,HR5341,control,unknown,0.0008771639986014749,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595303,HR5342,control,unknown,-0.13621649271207237,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595304,HR5343,control,unknown,-0.6025398296589429,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595305,HR5344,control,unknown,0.7783702337932726,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595306,HR5345,control,unknown,-1.4000933066161316,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595307,HR5348,control,unknown,0.8457790076864887,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595308,HR5349,control,unknown,0.03159899933644792,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595309,HR5350,control,unknown,0.25030130422221103,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595310,HR5352,asthma_unspecified,unknown,-0.2769128184085687,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595311,HR5354,control,unknown,-0.6415038046109764,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595312,HR5357,control,unknown,0.5965378772069941,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595313,HR5358,control,unknown,0.19696502616192,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595314,HR5359,control,unknown,-0.9506529901931163,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595315,HR5360,control,unknown,0.5494140466865295,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595316,HR5362,control,unknown,-0.24724654420048334,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595317,HR5363,control,unknown,-1.2399253213819736,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595318,HR5365,control,unknown,-0.4157136846635619,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595319,HR5366,control,unknown,0.473322365755583,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595320,HR5370,control,unknown,-1.1590060504205904,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595321,HR5372,control,unknown,-0.1521997049926617,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595322,HR5376,control,unknown,-0.17050880329272258,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595323,HR5379,control,unknown,0.4331293345176139,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595324,HR5381,control,unknown,-0.18466719030705822,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595325,HR5383,control,unknown,0.21473410578962845,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595326,HR5384,control,unknown,-0.3687194198331591,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595327,HR5385,asthma_unspecified,unknown,-0.12001990473446637,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595328,HR5387,control,unknown,-0.19797875413082486,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595329,HR5390,control,unknown,-0.6976445451679404,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595330,HR5392,control,unknown,-0.29614848363250706,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595331,HR5393,control,unknown,0.7539623009761649,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595332,HR5394,control,unknown,0.13820927441881006,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595333,SJ5398,control,unknown,0.15264243959768387,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595334,HR5399,control,unknown,-1.0115986475443248,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595335,HR5402,control,unknown,-0.39143415468708637,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595336,HR5409,control,unknown,-0.17351206560351518,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595337,HR5415,control,unknown,0.2134965212246055,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595338,HR5424,control,unknown,-0.2951259633245636,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595339,HR5425,control,unknown,0.43555407114294825,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595340,HR5426,control,unknown,-0.3517115488989417,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595341,HR5427,control,unknown,-0.24397008843969803,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595342,HR5429,control,unknown,-0.9112512328935746,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595343,HR5430,control,unknown,0.37324658575563124,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595344,HR5431,control,unknown,-0.9912732011714471,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595345,HR5434,control,unknown,-0.18084793057681706,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595346,HR5438,control,unknown,-0.10260778322708804,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595347,HR5439,control,unknown,-0.4853835243537569,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595348,HR5441,control,unknown,-0.10843620188888703,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595349,HR5442,control,unknown,0.42276478700087544,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595350,HR5443,control,unknown,-0.44263578624402156,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595351,HR5444,control,unknown,0.2916861869193442,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595352,HR5445,control,unknown,1.3180809035657088,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595353,HR5446,control,unknown,-0.2997022964440981,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595354,HR5452,control,unknown,-0.3629666223840553,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595355,HR5468,control,unknown,-0.8862902961560871,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595356,HR5473,control,unknown,-0.0736298503068583,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595357,HR5474,asthma_unspecified,unknown,-0.28671824007794955,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595358,HR5475,control,unknown,-0.4255847481344657,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595359,HR5476,control,unknown,-0.3598232897983653,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595360,HR5478,control,unknown,-0.02694729049793554,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595361,HR5484,control,unknown,0.16687694989445265,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595362,HR5489,control,unknown,0.6432604234957839,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595363,HR5493,control,unknown,0.04736673429630631,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595364,HR5495,control,unknown,0.04357058248857119,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595365,HR5496,control,unknown,0.5131587083295741,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595366,HR5499,control,unknown,-0.4027064141277375,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595367,HR5500,asthma_unspecified,unknown,-0.25984966960517036,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595368,HR5501,control,unknown,-1.4118876604633692,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595369,HR5503,control,unknown,-0.4890532123032704,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595370,HR5510,control,unknown,-0.8063290605451439,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595371,HR5517,control,unknown,-1.264534679345347,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595372,HR5579,control,unknown,0.028140677504993078,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595373,HR5523,control,unknown,-0.5600191341816417,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595374,HR5525,asthma_unspecified,unknown,-1.2015008187872747,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595375,HR5526,control,unknown,-0.13904621927745742,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595376,HR5527,control,unknown,0.41976725164619233,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595377,HR5532,control,unknown,0.35020354327329106,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595378,HR5580,control,unknown,0.8765139700538844,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595379,HR5581,control,unknown,0.3272812463719437,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595380,HR5582,control,unknown,0.572226832025459,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595381,HR5583,control,unknown,-0.4236053655340397,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595382,HR5600,control,unknown,0.45042502059642836,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595383,HR5601,control,unknown,-0.6963721836022178,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595384,HR5602,control,unknown,0.1629730604929874,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595385,HR5603,control,unknown,-0.2895291792449747,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595386,HR5604,control,unknown,-1.0279301294185557,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595387,HR5605,control,unknown,-0.9381766602149155,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595388,HR5606,control,unknown,0.8376409098457293,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595389,HR5608,control,unknown,0.19573814294925782,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595390,HR5609,control,unknown,-0.7553120413694566,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595391,HR5610,control,unknown,-0.08340141716534032,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595392,HR5611,control,unknown,-0.8338280635360954,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595393,HR5612,control,unknown,0.47941091156537413,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595394,HR5613,control,unknown,0.7934914942523004,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595395,HR5614,control,unknown,-0.9855377254755499,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595396,HR5615,control,unknown,0.5261608248424637,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595397,HR5616,control,unknown,-0.929516986013299,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595398,HR5617,control,unknown,0.016937462566149326,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595399,HR5618,control,unknown,-0.37500728608651396,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595400,HR5620,control,unknown,-1.3413102131642092,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595401,HR5621,control,unknown,0.3729956943348863,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595402,HR5622,control,unknown,-1.0309935283800222,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595403,HR5623,control,unknown,0.21058745233528242,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595404,HR5624,control,unknown,0.2607607561162258,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595405,HR5625,control,unknown,0.7687424808965746,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595406,HR5626,control,unknown,-0.13824097131016536,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595407,HR5627,control,unknown,0.30161886653947123,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595408,HR5628,control,unknown,0.5671755054005723,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595409,HR5629,control,unknown,0.11739581211132409,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595410,HR5630,control,unknown,0.21800687405748398,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595411,HR5631,control,unknown,-0.7173365991106703,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595412,HR5632,control,unknown,0.8396414979642334,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595413,HR5633,control,unknown,0.6126658632789135,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595414,HR5634,control,unknown,0.9138779408026627,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595415,HR5635,control,unknown,0.0008788954422831082,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595416,HR5636,control,unknown,-0.14725890603808525,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595417,HR5637,control,unknown,-0.8072492635770546,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595418,HR5638,control,unknown,0.5323307575334163,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595419,HR5639,control,unknown,-0.05542631915081497,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595420,HR5640,control,unknown,0.15481245628071424,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595421,HR5641,control,unknown,-0.15221268482741487,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595422,HR5642,control,unknown,-0.25447757419773326,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595423,HR5643,control,unknown,0.07740592036501341,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595424,HR5644,control,unknown,0.348423040938245,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595425,HR5645,control,unknown,-1.1787956025912658,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595426,HR5646,control,unknown,0.653085665034837,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595427,HR5647,control,unknown,0.4714109115021681,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595428,HR5648,control,unknown,-0.3829028548998261,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595429,HR5649,control,unknown,0.02913829853481542,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595430,HR5650,control,unknown,0.6104962112842576,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595431,HR5651,control,unknown,-0.398843928104408,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595432,HR5652,control,unknown,-0.5186758059294747,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595433,HR5653,control,unknown,-0.221229984365135,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595434,HR5654,control,unknown,-0.06183683600060122,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595435,HR5655,control,unknown,0.15216956671947246,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595436,HR5656,control,unknown,0.012131475594725641,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595437,HR5657,control,unknown,-0.5912829700932459,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595438,HR5658,control,unknown,0.5740880068034026,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595439,HR5659,control,unknown,0.3126375186973009,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595440,HR5660,control,unknown,-0.10327667586945684,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595441,HR5661,control,unknown,-0.7511333845705979,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595442,HR5662,control,unknown,-0.20007675659066124,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595443,HR5663,control,unknown,0.20729974609185528,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595444,HR5664,control,unknown,-0.8378218930368683,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595445,HR5665,control,unknown,0.13745750956932276,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595446,HR5666,control,unknown,0.5581873095444582,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595447,HR5667,control,unknown,-1.3805321765750662,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595448,HR5668,control,unknown,-1.24256144322414,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595449,HR5669,control,unknown,0.4135592823874095,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595450,HR5670,control,unknown,-0.43634743326571385,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595451,HR5671,control,unknown,0.37764365359490837,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595452,HR5672,control,unknown,-0.3871629421970532,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595453,HR5673,control,unknown,0.8046180721137951,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595454,HR5674,control,unknown,-0.5168132823089333,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595455,HR5675,control,unknown,-0.8251595592371,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595456,HR5676,control,unknown,-0.17435213034775776,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595457,HR5677,control,unknown,0.2339850914825687,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595458,HR5678,control,unknown,0.5779397582373802,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595459,HR5679,control,unknown,-0.7003969721237483,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595460,HR5680,control,unknown,0.1390048311106421,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595461,HR5681,control,unknown,-0.24943099142544814,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595462,HR5682,control,unknown,-0.6552772211556595,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595463,HR5683,control,unknown,-0.5823684311169437,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595464,HR5684,control,unknown,0.10086477121289117,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595465,HR5685,control,unknown,-1.1040181865016638,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595466,HR5686,control,unknown,-0.018149187212662548,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595467,HR5687,control,unknown,-0.08743982823942087,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595468,HR5688,control,unknown,0.7573692917421083,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595469,HR5689,control,unknown,0.4205030701852015,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595470,HR5690,control,unknown,-0.047724662971135125,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595471,HR5691,control,unknown,0.5265620600829055,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595472,HR5692,control,unknown,-0.08816480114515375,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595473,HR5693,control,unknown,-0.17301159564063592,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595474,HR5694,control,unknown,0.19239915865759016,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595475,HR5695,control,unknown,-0.3015525687125226,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595476,HR5696,control,unknown,-0.04195065223976472,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595477,HR5697,control,unknown,0.5656112954223321,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595478,HR5698,control,unknown,0.05279071266773613,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595479,HR5699,control,unknown,0.4625985190181326,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595480,HR5700,control,unknown,0.16343684517954402,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595481,HR5701,control,unknown,-0.5927766908791288,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595482,HR5703,control,unknown,-0.3609127030461663,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595483,HR5704,control,unknown,0.5915280723086559,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595484,HR5705,control,unknown,0.9002956085418217,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595485,HR5706,control,unknown,0.05808182953401947,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595486,HR5707,control,unknown,0.6074806787083826,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595487,HR5708,control,unknown,-1.5048122242373145,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595488,HR5709,control,unknown,-0.8514133369622209,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595489,HR5710,control,unknown,0.1592517224607421,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595490,HR5725,control,unknown,0.4567644183728727,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595491,HR5726,control,unknown,-0.4178484396424067,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595492,SJ1079,asthma_unspecified,unknown,-0.5565856380896498,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595493,SJ1107,asthma_unspecified,unknown,1.0836950604563185,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595494,SJ1176,asthma_unspecified,unknown,-0.23556372667803016,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595495,SJ1423,asthma_unspecified,unknown,0.29735022838352126,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595496,SJ5046,control,unknown,-0.4376341110187469,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595497,SJ5108,control,unknown,-0.9439528287869986,3,1.0,large_nasal_epithelial_validation
+GSE152004,GSM4595498,SJ5401,asthma_unspecified,unknown,-0.3396806722454125,3,1.0,large_nasal_epithelial_validation

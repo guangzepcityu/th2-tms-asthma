@@ -1,0 +1,29 @@
+name: th2mucus
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - requests
+  - tqdm
+  - pyyaml
+  - openpyxl
+  - pyarrow
+  - h5py
+  - anndata
+  - lxml
+  - beautifulsoup4
+  - networkx
+  - joblib
+  - pip:
+      - GEOparse
+      - mygene
+      - gseapy
+      - upsetplot

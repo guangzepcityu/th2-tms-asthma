@@ -1,0 +1,8 @@
+cohort,n,has_age,has_gender,has_ocs,has_feno,has_blood_eosinophils,has_fev1
+GSE43696,108,True,True,False,False,False,False
+GSE63142,155,False,False,False,False,False,False
+GSE67472,105,True,True,False,False,False,False
+GSE76226,99,True,True,True,False,False,False
+GSE152004,695,False,False,False,False,False,False
+GSE41861,138,True,True,False,False,False,False
+GSE4302,118,False,False,False,False,False,False

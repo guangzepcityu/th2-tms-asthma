@@ -1,0 +1,57 @@
+score_name,chosen_celltype,count,median,mean
+selected_TMS,Goblet,3248,0.4064679,0.40368706
+selected_TMS,Club,1127,0.3205305,0.31923267
+selected_TMS,Serous,22,0.29495233,0.2288844
+selected_TMS,Mucous-ciliated,630,0.17942852,0.20870116
+selected_TMS,Hillock,573,0.0908826,0.09966759
+selected_TMS,quiesGoblet,3788,0.011956202,0.032808438
+selected_TMS,Deuterosomal,229,-0.031597048,0.01632119
+selected_TMS,Suprabasal,3253,-0.115956776,-0.07848735
+selected_TMS,Ciliated,3281,-0.12571506,-0.117889926
+selected_TMS,Cycling basal,382,-0.12635612,-0.1107778
+selected_TMS,Basal,2192,-0.34100255,-0.29556167
+selected_TMS,Early ciliated,285,-0.46617067,-0.39491442
+selected_TMS,Ionocyte,196,-0.5310854,-0.40134773
+selected_TMS,quiesBasal,1204,-0.5310854,-0.38959512
+classical_type2,Hillock,573,0.474771,0.35016602
+classical_type2,Cycling basal,382,0.342933,0.3985328
+classical_type2,Basal,2192,0.33511055,0.27456906
+classical_type2,Ionocyte,196,0.19517356,0.0709982
+classical_type2,Ciliated,3281,-0.3136254,-0.20688137
+classical_type2,Club,1127,-0.3136254,0.16820364
+classical_type2,Early ciliated,285,-0.3136254,-0.24275161
+classical_type2,Deuterosomal,229,-0.3136254,-0.19231486
+classical_type2,Goblet,3248,-0.3136254,-0.0015098746
+classical_type2,Mucous-ciliated,630,-0.3136254,0.012743423
+classical_type2,Serous,22,-0.3136254,-0.3136254
+classical_type2,Suprabasal,3253,-0.3136254,0.17046556
+classical_type2,quiesBasal,1204,-0.3136254,-0.0719397
+classical_type2,quiesGoblet,3788,-0.3136254,-0.21920773
+mucus_goblet,Goblet,3248,0.6825026,0.7456642
+mucus_goblet,Mucous-ciliated,630,0.25544095,0.36521015
+mucus_goblet,quiesGoblet,3788,0.17674524,0.26420432
+mucus_goblet,Club,1127,0.009403003,0.10603314
+mucus_goblet,Ciliated,3281,-0.21481581,-0.2057592
+mucus_goblet,Deuterosomal,229,-0.21687831,-0.12299472
+mucus_goblet,Cycling basal,382,-0.3408304,-0.27273285
+mucus_goblet,Suprabasal,3253,-0.3571112,-0.3111233
+mucus_goblet,Basal,2192,-0.41708553,-0.3968522
+mucus_goblet,Serous,22,-0.4346695,-0.14556994
+mucus_goblet,quiesBasal,1204,-0.44069722,-0.46941602
+mucus_goblet,Ionocyte,196,-0.44969785,-0.40450364
+mucus_goblet,Early ciliated,285,-0.47048745,-0.4317893
+mucus_goblet,Hillock,573,-0.6767432,-0.5447589
+type2_mucus_curated,Goblet,3248,0.414914,0.4732306
+type2_mucus_curated,Mucous-ciliated,630,0.17772007,0.2638698
+type2_mucus_curated,Club,1127,0.1199188,0.17129098
+type2_mucus_curated,quiesGoblet,3788,0.017686266,0.07162983
+type2_mucus_curated,Cycling basal,382,-0.050733745,0.035951488
+type2_mucus_curated,Suprabasal,3253,-0.17651843,-0.06516937
+type2_mucus_curated,Ciliated,3281,-0.19802605,-0.18341118
+type2_mucus_curated,Deuterosomal,229,-0.21714078,-0.15511808
+type2_mucus_curated,Basal,2192,-0.2772487,-0.18637846
+type2_mucus_curated,Ionocyte,196,-0.3856497,-0.39160585
+type2_mucus_curated,Hillock,573,-0.43087748,-0.42784548
+type2_mucus_curated,Early ciliated,285,-0.47087952,-0.410221
+type2_mucus_curated,quiesBasal,1204,-0.4730705,-0.39712965
+type2_mucus_curated,Serous,22,-0.51709604,-0.30027133

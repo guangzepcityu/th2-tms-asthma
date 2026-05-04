@@ -1,0 +1,8 @@
+accession,dataset_role,comparison,group_a,group_b,n_a,n_b,median_a,median_b,delta_median,p_value,n_strict_genes_available,strict_signature_completeness
+GSE43696,discovery,severe_asthma_vs_mild_moderate_asthma,severe_asthma,mild_moderate_asthma,38,50,0.3735139147762795,-0.09818852570615487,0.47170244048243437,0.008475832569917246,3,1.0
+GSE63142,main_external_validation,severe_asthma_vs_mild_moderate_asthma,severe_asthma,mild_moderate_asthma,56,72,0.34258846619296746,-0.2318544157748835,0.574442881967851,2.6079554044757378e-05,3,1.0
+GSE76226,ubio_pred_validation,severe_asthma_vs_mild_moderate_asthma,severe_asthma,mild_moderate_asthma,63,36,0.2090199879153324,-0.11405528551424099,0.32307527342957343,0.049114312699981934,2,0.6666666666666666
+GSE4302,type2_concordance_validation,asthma_unspecified_vs_control,asthma_unspecified,control,74,28,-0.1036443415777801,0.0333446677170011,-0.1369890092947812,0.7329651413374704,3,1.0
+GSE67472,type2_concordance_validation,type2_high_vs_type2_low,type2_high,type2_low,40,22,0.11344209271010067,-0.17784052214688828,0.2912826148569889,0.08653298788779555,3,1.0
+GSE41861,upper_lower_airway_type2_validation,severe_asthma_vs_mild_moderate_asthma,severe_asthma,mild_moderate_asthma,10,81,0.259038305232176,-0.02304436664960215,0.28208267188177816,0.10031531245854548,3,1.0
+GSE152004,large_nasal_epithelial_validation,asthma_unspecified_vs_control,asthma_unspecified,control,441,254,0.1022251379258887,-0.07851563373609931,0.18074077166198801,0.00034179635002513887,3,1.0

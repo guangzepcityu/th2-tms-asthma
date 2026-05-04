@@ -1,0 +1,8 @@
+cohort,contrast,n_a,n_b,median_delta,cliffs_delta_tms,cliffs_delta_classical,cohens_d_tms,p_value
+GSE43696,severe_asthma vs mild_moderate_asthma,38,50,0.4761,0.3621,0.0095,0.5485,0.0038079591072188884
+GSE63142,severe_asthma vs mild_moderate_asthma,56,72,0.2732,0.3408,-0.0789,0.6314,0.0009757277197229797
+GSE67472,type2_high vs type2_low,40,22,0.5489,0.7114,0.975,1.4121,4.274321951876405e-06
+GSE76226,severe_asthma vs mild_moderate_asthma,63,36,0.024,0.0362,0.0353,0.0109,0.7683039301909234
+GSE41861,severe_asthma vs mild_moderate_asthma,10,81,0.2276,0.284,-0.0543,0.5221,0.1462292604132922
+GSE152004,asthma_unspecified vs control,441,254,0.1402,0.1783,0.1759,0.3271,8.929096638531196e-05
+GSE4302,asthma_unspecified vs control,74,28,0.1328,0.2654,0.7066,0.5205,0.03955642944283566

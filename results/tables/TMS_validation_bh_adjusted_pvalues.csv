@@ -1,0 +1,7 @@
+accession,comparison,group_a,group_b,n_a,n_b,delta_median,p_value,bh_adj_p_value,fdr_significant_0.05,bh_adj_p_value_all_tests,fdr_significant_0.05_all,n_signature_genes_available,signature_completeness_flag
+GSE67472,type2_high_vs_type2_low,type2_high,type2_low,40,22,0.548853589881769,4.274321951876405e-06,2.564593171125843e-05,True,2.564593171125843e-05,True,6,complete
+GSE152004,asthma_unspecified_vs_control,asthma_unspecified,control,441,254,0.1401948573094104,8.929096638531196e-05,0.0002678728991559359,True,0.0002678728991559359,True,6,complete
+GSE63142,severe_asthma_vs_mild_moderate_asthma,severe_asthma,mild_moderate_asthma,56,72,0.2732094897813722,0.0009757277197229,0.0019514554394458,True,0.00234174652733496,True,6,complete
+GSE4302,asthma_unspecified_vs_control,asthma_unspecified,control,74,28,0.1328099089054658,0.0395564294428356,0.0593346441642534,False,0.0643513435933728,False,6,complete
+GSE41861,severe_asthma_vs_mild_moderate_asthma,severe_asthma,mild_moderate_asthma,10,81,0.2275762661076332,0.1462292604132922,0.17547511249595063,False,0.17547511249595063,False,4,partial_low
+GSE76226,severe_asthma_vs_mild_moderate_asthma,severe_asthma,mild_moderate_asthma,63,36,0.024045457489927,0.7683039301909234,0.7683039301909234,False,0.7683039301909234,False,5,partial_acceptable

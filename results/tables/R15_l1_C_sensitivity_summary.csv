@@ -1,0 +1,6 @@
+C,n_nonzero_any_gene_mean,upregulated_genes_freq_ge_0_50,n_upregulated_freq_ge_0_50,upregulated_genes_freq_ge_0_70,n_upregulated_freq_ge_0_70,n_tms_genes_freq_ge_0_50,n_tms_genes_freq_ge_0_70,min_tms_selection_frequency,median_tms_selection_frequency
+0.1,9,,0,,0,0,0,0.0,0.0025
+0.25,18,DUOX1;BPIFB1,2,DUOX1,1,2,1,0.225,0.34750000000000003
+0.5,19,BPIFB1;DUOX1;CEACAM6;CST1;NOS2,5,BPIFB1;DUOX1;CEACAM6,3,5,3,0.43,0.735
+1.0,20,BPIFB1;DUOX1;CEACAM6;NOS2;CST1;DUOX2;IL13RA2,7,BPIFB1;DUOX1;CEACAM6;NOS2;CST1,5,6,5,0.635,0.895
+2.0,20,DUOX1;BPIFB1;CST1;NOS2;CEACAM6;DUOX2;IL13RA2;MUC5AC;MUC4;CEACAM5;MUC1,11,DUOX1;BPIFB1;CST1;NOS2;CEACAM6;DUOX2;IL13RA2,7,6,6,0.78,0.925

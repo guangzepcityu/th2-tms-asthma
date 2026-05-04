@@ -1,0 +1,68 @@
+project:
+  name: th2_mucus_airway_epithelium
+  score_name: TMS
+  target_journal: Frontiers in Immunology
+
+core_bulk_datasets:
+  GSE43696:
+    role: discovery
+    platform: GPL6480
+    platform_name: Agilent-014850 Whole Human Genome Microarray 4x44K
+    technology: agilent_microarray
+    sample_type: bronchial_epithelial_cells
+    primary_use: severe_vs_mild_moderate_discovery
+  GSE63142:
+    role: main_external_validation
+    platform: GPL6480
+    platform_name: Agilent-014850 Whole Human Genome Microarray 4x44K
+    technology: agilent_microarray
+    sample_type: bronchial_epithelial_cells
+    primary_use: severe_vs_mild_moderate_validation
+  GSE76226:
+    role: ubio_pred_validation
+    platform: GPL13158
+    platform_name: Affymetrix HT HG-U133+ PM Array Plate
+    technology: affymetrix_microarray
+    sample_type: bronchial_epithelial_brushings
+    primary_use: severe_vs_moderate_asthma_validation
+  GSE4302:
+    role: type2_concordance_validation
+    platform: GPL570
+    platform_name: Affymetrix Human Genome U133 Plus 2.0 Array
+    technology: affymetrix_microarray
+    sample_type: airway_epithelial_brushings
+    primary_use: classical_type2_label_concordance
+  GSE67472:
+    role: type2_concordance_validation
+    platform: GPL16311
+    platform_name: Affymetrix Human Genome U133 Plus 2.0 Array with Brainarray CDF
+    technology: affymetrix_microarray
+    sample_type: airway_epithelial_brushings
+    primary_use: classical_type2_label_concordance
+  GSE41861:
+    role: upper_lower_airway_type2_validation
+    platform: GPL570
+    platform_name: Affymetrix Human Genome U133 Plus 2.0 Array
+    technology: affymetrix_microarray
+    sample_type: nasal_and_bronchial_epithelial_brushings
+    primary_use: upper_lower_airway_type2_concordance
+  GSE152004:
+    role: large_nasal_epithelial_validation
+    platform: GPL11154
+    platform_name: Illumina HiSeq 2000
+    technology: rnaseq_normalized_expression
+    sample_type: nasal_epithelial_brushings
+    primary_use: pediatric_nasal_type2_endotype_validation
+
+single_cell_datasets:
+  GSE193816:
+    role: single_cell_localization
+    platform: 10x_scRNAseq
+    sample_type: lower_airway_mucosa
+    primary_use: goblet_secretory_epithelial_localization
+
+excluded_datasets:
+  GSE41863:
+    reason: sputum_samples_not_airway_epithelial_brushings
+  GSE85567:
+    reason: not_a_clear_paired_anti_IL5_or_anti_IL5R_treatment_response_dataset

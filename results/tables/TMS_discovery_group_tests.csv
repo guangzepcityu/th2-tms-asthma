@@ -1,0 +1,4 @@
+accession,dataset_role,comparison,group_a,group_b,n_a,n_b,median_a,median_b,delta_median,p_value,n_signature_genes_available,signature_completeness,signature_completeness_flag
+GSE43696,discovery,severe_asthma_vs_mild_moderate_asthma,severe_asthma,mild_moderate_asthma,38,50,0.3296630344590485,-0.14643405082712155,0.47609708528617,0.0038079591072188884,6,1.0,complete
+GSE43696,discovery,severe_asthma_vs_control,severe_asthma,control,38,20,0.3296630344590485,-0.3932132810178586,0.7228763154769071,7.27624627402717e-05,6,1.0,complete
+GSE43696,discovery,mild_moderate_asthma_vs_control,mild_moderate_asthma,control,50,20,-0.14643405082712155,-0.3932132810178586,0.24677923019073703,0.004883535497117456,6,1.0,complete

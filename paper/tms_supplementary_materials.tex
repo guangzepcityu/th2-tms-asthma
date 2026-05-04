@@ -1,0 +1,387 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{float}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{xurl}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{pifont}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue,breaklinks=true}
+\doublespacing
+\setlength{\parindent}{0.5in}
+\setlength{\parskip}{0.2em}
+\newcommand{\keywordsline}[1]{\noindent\textit{Keywords}: #1}
+\title{Supplementary Materials for A Prior-Initiated, L1-Prioritized Th2-Mucus Epithelial Remodeling Gene Set: Partial but Cohort-Dependent Cross-Cohort Replication in Public Asthma Airway Transcriptomic Datasets}
+\author{Guangze Pan\\City University of Hong Kong, Hong Kong SAR, China\\\href{mailto:gzpan2-c@my.cityu.edu.hk}{gzpan2-c@my.cityu.edu.hk}}
+\date{Supplementary Materials}
+\begin{document}
+\maketitle
+\section*{Supplementary Materials}
+
+\subsection*{Supplementary Table S1. Multiple-testing-adjusted p-values for primary external validation contrasts.}
+
+Benjamini-Hochberg false discovery rate correction applied across the six primary external validation contrasts. Raw p-values from two-sided Mann-Whitney U tests. Adjusted p-values < 0.05 are shown in bold. A broader 13-test sensitivity correction is provided in \texttt{results/tables/R13\_full\_13\_test\_bh\_adjustment.csv}.
+
+\textit{Data file: \texttt{results/tables/TMS\_validation\_bh\_adjusted\_pvalues.csv}}
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Cohort & Contrast & n (A vs B) & Median Δ & Raw p & BH-adjusted p & FDR < 0.05 \\
+\midrule
+GSE67472 & type-2-high vs type-2-low & 40 vs 22 & 0.549 & 4.27e-06 & \textbf{2.6e-05} & Yes \\
+GSE152004 & asthma vs control & 441 vs 254 & 0.140 & 8.93e-05 & \textbf{2.68e-04} & Yes \\
+GSE63142 & severe vs mild/moderate & 56 vs 72 & 0.273 & 9.76e-04 & \textbf{0.00195} & Yes \\
+GSE4302 & asthma vs control & 74 vs 28 & 0.133 & 0.0396 & 0.0593 & No \\
+GSE41861 & severe vs mild/moderate & 10 vs 81 & 0.228 & 0.146 & 0.175 & No \\
+GSE76226 & severe vs mild/moderate & 63 vs 36 & 0.024 & 0.768 & 0.768 & No \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+Three of six primary external contrasts survived FDR < 0.05. GSE4302 (raw p = 0.0396) did not survive correction. When BH correction was expanded across the 13-test sensitivity family, the same three primary external comparisons survived, along with secondary control comparisons in GSE63142 and GSE67472.
+
+---
+
+\subsection*{Supplementary Table S2. Head-to-head comparison of TMS and classical type-2 score, with residual analysis.}
+
+For each primary validation contrast, TMS and the classical POSTN/CLCA1/SERPINB2 score are compared side-by-side. TMS was then residualized on the classical score through linear regression, and the residuals were tested for group discrimination.
+
+\textit{Data files: \texttt{results/tables/TMS\_vs\_classical\_head\_to\_head.csv} and \texttt{results/tables/TMS\_residualized\_on\_classical.csv}}
+
+\subsubsection*{Head-to-head comparison}
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Cohort & Contrast & Score & Median Δ & p-value \\
+\midrule
+GSE63142 & severe vs mild/moderate & TMS & 0.273 & 9.76e-04 \\
+GSE63142 & severe vs mild/moderate & Classical & $-$0.228 & 0.447 \\
+GSE67472 & type-2-high vs type-2-low & TMS & 0.549 & 4.27e-06 \\
+GSE67472 & type-2-high vs type-2-low & Classical & 1.638 & 2.90e-10 \\
+GSE152004 & asthma vs control & TMS & 0.140 & 8.93e-05 \\
+GSE152004 & asthma vs control & Classical & 0.499 & 1.11e-04 \\
+GSE4302 & asthma vs control & TMS & 0.133 & 0.0396 \\
+GSE4302 & asthma vs control & Classical & 0.690 & 4.13e-08 \\
+GSE76226 & severe vs mild/moderate & TMS & 0.024 & 0.768 \\
+GSE76226 & severe vs mild/moderate & Classical & 0.041 & 0.774 \\
+GSE41861 & severe vs mild/moderate & TMS & 0.228 & 0.146 \\
+GSE41861 & severe vs mild/moderate & Classical & $-$0.057 & 0.785 \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+In GSE63142, TMS outperforms the classical score for severity discrimination (p = 9.76e-04 vs p = 0.447). In GSE67472, the classical score is stronger (p = 2.90e-10). In GSE152004, both scores perform similarly.
+
+\subsubsection*{Residual analysis}
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Cohort & Contrast & n & TMS-Classical r & Residual median Δ & Residual p & Independent? \\
+\midrule
+GSE63142 & severe vs mild/moderate & 155 & 0.617 & 0.382 & 4.4e-06 & \textbf{Yes} \\
+GSE152004 & asthma vs control & 695 & 0.695 & 0.076 & 0.0155 & \textbf{Yes} \\
+GSE67472 & type-2-high vs type-2-low & 105 & 0.629 & 0.067 & 0.431 & No \\
+GSE41861 & severe vs mild/moderate & 138 & 0.470 & 0.281 & 0.0667 & No \\
+GSE4302 & asthma vs control & 118 & 0.511 & $-$0.039 & 0.756 & No \\
+GSE76226 & severe vs mild/moderate & 99 & 0.577 & 0.014 & 0.980 & No \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+TMS retained significant group discrimination after controlling for the classical type-2 score in GSE63142 (residual p = 4.4e-06) and GSE152004 (residual p = 0.016), indicating independent mucus/secretory remodeling information beyond general type-2 epithelial activation in these cohorts.
+
+---
+
+\subsection*{Supplementary Note S1. Candidate selection fallback disclosure.}
+
+Of 35 eligible prior-pool genes, only 3 passed the nominal differential expression filter (p < 0.05 and |log2FC| > 0.25) in the severe versus mild/moderate asthma contrast. Of these, only 1 was upregulated (\textbf{DUOX1}). Because fewer than 8 candidates met the nominal criteria, the L1 candidate pool was expanded to the top 20 genes ranked by descending priority score, following a documented fallback rule. The priority score combines percentile ranks of absolute log2 fold change, negative log10 p-value, and absolute severity Spearman correlation.
+
+Among the 6 final TMS genes, only \textbf{DUOX1} (selection frequency 0.935) passed the nominal differential expression filter. The remaining five genes (\textbf{BPIFB1}, 0.910; \textbf{CEACAM6}, 0.835; \textbf{CST1}, 0.635; \textbf{NOS2}, 0.630; \textbf{IL13RA2}, 0.515) were included as components of the multivariate L1-prioritized module despite not meeting the nominal univariate threshold. Of 11 upregulated L1-selected genes, 6 exceeded the 50\% selection-frequency threshold and 5 fell below it, confirming that the 50\% threshold was binding and not merely descriptive.
+
+---
+
+\subsection*{Supplementary Note S2. U-BIOPRED molecular subphenotype availability.}
+
+The GSE76226 samples originate from the U-BIOPRED severe asthma cohort, for which Kuo et al. (2017, Reference 15) defined transcriptomic-associated clusters (TAC1-TAC3) spanning type-2-high, type-2-low, and mixed molecular endotypes. These subphenotype labels were not accessible from the public GEO metadata for GSE76226 (the \texttt{inferred\_type2\_label} field is "unknown" for all samples). Re-analysis of TMS across U-BIOPRED molecular subtypes would require access to the original TAC cluster assignments or the underlying clinical metadata, which were not included in the GEO deposit. This limitation is acknowledged in the Discussion.
+
+---
+
+\subsection*{Supplementary Table S3. Clinical metadata availability across analysis cohorts.}
+
+\textit{Data file: \texttt{results/tables/clinical\_metadata\_availability.csv}}
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Cohort & n & Age & Gender & OCS & FeNO & Blood Eosinophils & FEV1\% \\
+\midrule
+GSE43696 & 108 & \checkmark{} & \checkmark{} & $\times$ & $\times$ & $\times$ & $\times$ \\
+GSE63142 & 155 & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ \\
+GSE67472 & 105 & \checkmark{} & \checkmark{} & $\times$ & $\times$ & $\times$ & $\times$ \\
+GSE76226 & 99 & \checkmark{} & \checkmark{} & \checkmark{} & $\times$ & $\times$ & $\times$ \\
+GSE152004 & 695 & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ \\
+GSE41861 & 138 & \checkmark{} & \checkmark{} & $\times$ & $\times$ & $\times$ & $\times$ \\
+GSE4302 & 118 & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+FeNO, blood eosinophil counts, and FEV1\% predicted were not available in any analyzed GEO dataset. TMS showed no significant association with age, gender, or OCS in any cohort (all p > 0.18).
+
+---
+
+\subsection*{Supplementary Table S4. Standardized effect sizes for primary contrasts with bootstrap confidence intervals.}
+
+\textit{Data file: \texttt{results/tables/R13\_effect\_sizes\_primary\_with\_bootstrap\_ci.csv}}
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Cohort & Contrast & n (A vs B) & Cliff's $\delta$ (95\% bootstrap CI) & Cohen's d & Role \\
+\midrule
+GSE67472 & type-2-high vs type-2-low & 40 vs 22 & 0.711 (0.498 to 0.898) & 1.383 & External \\
+GSE43696 & severe vs mild/moderate & 38 vs 50 & 0.362 (0.125 to 0.586) & 0.556 & Construction descriptive \\
+GSE63142 & severe vs mild/moderate & 56 vs 72 & 0.341 (0.156 to 0.514) & 0.632 & External \\
+GSE41861 & severe vs mild/moderate & 10 vs 81 & 0.284 ($-$0.119 to 0.669) & 0.509 & External \\
+GSE4302 & asthma vs control & 74 vs 28 & 0.265 (0.034 to 0.486) & 0.502 & External \\
+GSE152004 & asthma vs control & 441 vs 254 & 0.178 (0.091 to 0.271) & 0.333 & External \\
+GSE76226 & severe vs mild/moderate & 63 vs 36 & 0.036 ($-$0.213 to 0.280) & 0.011 & External \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+Effect size interpretation: negligible < 0.147, small < 0.33, medium < 0.474, large $\geq$ 0.474. The three FDR-surviving contrasts (GSE67472, GSE63142, GSE152004) span small-to-large effects.
+
+---
+
+\subsection*{Supplementary Table S5. Metadata harmonization rules per cohort.}
+
+Each cohort's metadata was obtained from GEO SOFT files and harmonized to standardized group labels using rule-based text parsing. The table below documents the primary parsing patterns, excluded samples, and rationale for exclusion.
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Cohort & Platform & n (raw) & Tissue & Parsing Rule / Text Pattern & Excluded Samples & Exclusion Reason \\
+\midrule
+GSE43696 & GPL6480 & 108 & Bronchial epithelium & \texttt{infer\_structured\_group()} $\rightarrow$ \texttt{characteristics\_ch1} field \texttt{disease state:} parsed with regex; "Control" $\rightarrow$ control, "Severe" $\rightarrow$ severe\_asthma, remaining asthma $\rightarrow$ mild\_moderate\_asthma & 0 & None \\
+GSE63142 & GPL6480 & 155 & Bronchial epithelium & \texttt{infer\_structured\_group()} $\rightarrow$ \texttt{characteristics\_ch1} field \texttt{individual:} parsed; "control" $\rightarrow$ control, "not severe asthmatic" $\rightarrow$ mild\_moderate\_asthma, "severe asthmatic" $\rightarrow$ severe\_asthma & 0 & None \\
+GSE76226 & GPL13158 & 99 & Bronchial brushings & \texttt{infer\_structured\_group()} $\rightarrow$ \texttt{characteristics\_ch1} field \texttt{diagnosis:} parsed; "moderate\_asthma" $\rightarrow$ mild\_moderate\_asthma, "severe\_asthma" $\rightarrow$ severe\_asthma & 0 & None \\
+GSE4302 & GPL570 & 118 & Airway epithelial brushings & \texttt{infer\_group()} $\rightarrow$ fallback text matching: "asthmatic" $\rightarrow$ asthma\_unspecified, "control/healthy" $\rightarrow$ control & 16 & Smoker samples (\texttt{sample type: Smoker}) not relevant to asthma-vs-control contrast \\
+GSE67472 & GPL16311 & 105 & Airway epithelium & \texttt{infer\_group()} $\rightarrow$ \texttt{characteristics\_ch1} field \texttt{th2 group:} parsed; "high" $\rightarrow$ type2\_high, "low" $\rightarrow$ type2\_low; \texttt{infer\_type2\_label()} from all metadata text & 0 & None \\
+GSE41861 & GPL570 & 138 & Nasal (n=57) + Bronchial (n=81) & \texttt{infer\_structured\_group()} $\rightarrow$ \texttt{characteristics\_ch1} field \texttt{severity:} parsed; "Moderate" $\rightarrow$ mild\_moderate\_asthma, "Severe" $\rightarrow$ severe\_asthma, non-asthma $\rightarrow$ control & 0 & All tissue types included; tissue source identified from \texttt{characteristics\_ch1} \\
+GSE152004 & GPL11154 & 695 & Nasal epithelium & \texttt{infer\_group()} $\rightarrow$ \texttt{characteristics\_ch1} field \texttt{asthma status:} parsed; "asthmatic" $\rightarrow$ asthma\_unspecified, non-asthmatic $\rightarrow$ control & 0 & None \\
+GSE193816 & 10x scRNA-seq & 21 channels (8 donors) & Lower airway mucosa & \texttt{infer\_structured\_group()} $\rightarrow$ phenotype parsed: "AA" $\rightarrow$ allergic\_asthma, "ANA" $\rightarrow$ allergic\_non\_asthmatic\_control & 0 & Single-cell dataset; pseudobulk analysis used Channel-level grouping \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+Parsing functions: \texttt{infer\_structured\_group()} (defined in \texttt{scripts/02\_extract\_metadata.py}, line 68) first attempts structured field-based parsing from GEO characteristics fields. If structured fields are absent or ambiguous, \texttt{infer\_group()} (line 38) uses regex-based fallback matching on the full metadata text. All harmonization code is version-controlled in \texttt{scripts/02\_extract\_metadata.py}.
+
+---
+
+\subsection*{Supplementary Table S6. External-cohort non-circular enrichment analysis.}
+
+TMS-designed gene sets were tested for enrichment in high-TMS vs low-TMS samples (median-split) in two external cohorts (GSE63142 and GSE152004), with the six TMS genes excluded from the gene universe, upregulated gene list, and gene set members to eliminate direct circularity. P-values from one-sided hypergeometric tests; FDR correction across 6 gene set categories.
+
+\textit{Data files: \texttt{results/tables/external\_enrichment\_GSE63142.csv} and \texttt{results/tables/external\_enrichment\_GSE152004.csv}}
+
+\subsubsection*{GSE63142 (bronchial, n=155, complete 6-gene availability)}
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Gene Set Category & n Genes & Overlap & p-value & FDR & Significant \\
+\midrule
+Goblet/Mucus & 8 & 8/8 & <0.0001 & <0.0001 & \checkmark{} \\
+Classical Type-2 & 3 & 3/3 & 0.0041 & 0.0122 & \checkmark{} \\
+IL-4/IL-13/STAT6 & 9 & 5/9 & 0.0074 & 0.0148 & \checkmark{} \\
+Epithelial Remodeling/Barrier & 10 & 1/10 & 0.8246 & 0.9895 & $\times$ \\
+Secretory Immunity & 7 & 1/7 & 0.7043 & 1.0000 & $\times$ \\
+Redox/Nitric Oxide & 7 & 0/7 & 1.0000 & 1.0000 & $\times$ \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+\subsubsection*{GSE152004 (nasal, n=695, complete 6-gene availability)}
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Gene Set Category & n Genes & Overlap & p-value & FDR & Significant \\
+\midrule
+Goblet/Mucus & 8 & 8/8 & <0.0001 & <0.0001 & \checkmark{} \\
+IL-4/IL-13/STAT6 & 9 & 9/9 & <0.0001 & <0.0001 & \checkmark{} \\
+Classical Type-2 & 3 & 3/3 & 0.0161 & 0.0323 & \checkmark{} \\
+Epithelial Remodeling/Barrier & 10 & 5/10 & 0.0814 & 0.1220 & $\times$ \\
+Secretory Immunity & 7 & 2/7 & 0.5619 & 0.6743 & $\times$ \\
+Redox/Nitric Oxide & 7 & 1/7 & 0.8700 & 0.8700 & $\times$ \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+In both external cohorts, Goblet/Mucus, Classical Type-2, and IL-4/IL-13/STAT6 programs were significantly enriched among high-TMS upregulated genes after excluding all six TMS genes. This supports the biological coherence of the TMS module in independent cohorts without relying on self-referential gene set definitions.
+
+---
+
+\subsection*{Supplementary Table S7. Donor-aware single-cell TMS analysis and compositional bias assessment.}
+
+\textit{Data files: \texttt{results/tables/donor\_aware\_sc\_tms.csv}, \texttt{results/tables/pseudobulk\_compositional\_analysis.csv}, and \texttt{results/tables/R14\_pseudobulk\_composition\_power.csv}}
+
+\subsubsection*{A. Cell-type TMS ranking: global vs per-donor z-scoring}
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Cell Type & n Cells & Global Z-score Median & Donor-Aware Z-score Median & Global Rank & Donor Rank \\
+\midrule
+Goblet & 3,248 & 0.372 & 0.408 & 1 & 1 \\
+Club & 1,127 & 0.317 & 0.338 & 2 & 2 \\
+Mucous-ciliated & 630 & 0.182 & 0.271 & 3 & 3 \\
+Deuterosomal & 278 & 0.001 & 0.001 & 4 & 4 \\
+Hillock & 169 & $-$0.121 & $-$0.205 & 6 & 8 \\
+Ciliated & 3,281 & $-$0.151 & $-$0.228 & 7 & 10 \\
+Cycling basal & 1,623 & $-$0.171 & $-$0.207 & 9 & 9 \\
+Basal & 2,192 & $-$0.328 & $-$0.412 & 11 & 11 \\
+Ionocyte & 168 & $-$0.533 & $-$0.480 & 13 & 13 \\
+Early ciliated & 660 & $-$0.533 & $-$0.492 & 13 & 14 \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+Spearman rank correlation (global vs per-donor): $\rho$ = 0.938, p < 0.001. The cell-type ranking of TMS is highly preserved between global and per-donor z-scoring, indicating that the global approach does not substantially distort the relative cell-type ordering.
+
+\subsubsection*{B. Pseudobulk compositional bias analysis}
+
+Pseudobulk TMS was computed for each of 21 single-cell channels (8 donors) and correlated with cell-type proportions within each channel. No cell-type proportion was significantly correlated with pseudobulk TMS:
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Cell Type & Spearman r & p-value \\
+\midrule
+Goblet & 0.361 & 0.108 \\
+Club & 0.182 & 0.430 \\
+Ciliated & $-$0.366 & 0.103 \\
+Mucous-ciliated & $-$0.190 & 0.410 \\
+Cycling basal & 0.274 & 0.229 \\
+Deuterosomal & $-$0.230 & 0.316 \\
+Ionocyte & $-$0.140 & 0.544 \\
+Hillock & $-$0.073 & 0.754 \\
+Basal & 0.071 & 0.758 \\
+Early ciliated & 0.058 & 0.801 \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+No correlation reached nominal significance (all p > 0.05). Goblet cell proportion showed the numerically strongest positive correlation (r = 0.361, p = 0.108), and ciliated cell proportion showed the strongest inverse correlation (r = $-$0.366, p = 0.103). However, the pseudobulk analysis was underpowered: with n = 21 channels, approximate two-sided power to detect |$\rho$| = 0.4 was 43.6\%, and |$\rho$| $\approx$ 0.579 would be required for 80\% power. These results reduce, but do not eliminate, concern that cell-type composition contributes to pseudobulk TMS variation.
+
+---
+
+\subsection*{Supplementary Table S8. Null calibration of L1 selection frequencies.}
+
+\textit{Data file: \texttt{results/tables/R1\_null\_calibration\_stability\_selection.csv}}
+
+Null distributions were generated by randomly permuting severity labels in GSE43696 1,000 times and repeating the full L1 selection pipeline (200 splits, C = 0.5, top 20 candidates). Empirical p-values were computed as the percentage of null selection frequencies that equaled or exceeded the observed selection frequency. p95 is the 95th percentile of the null distribution for each gene.
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Gene & Observed Freq & Null Mean & Null SD & Null p95 & Null p99 & p\_empirical \\
+\midrule
+DUOX1 & 0.565 & 0.543 & 0.295 & 0.950 & 1.000 & 0.350 \\
+BPIFB1 & 0.525 & 0.533 & 0.285 & 0.980 & 1.000 & 0.430 \\
+CEACAM6 & 0.570 & 0.599 & 0.256 & 0.990 & 1.000 & 0.230 \\
+CST1 & 0.555 & 0.490 & 0.249 & 0.910 & 0.990 & 0.260 \\
+NOS2 & 0.570 & 0.565 & 0.271 & 0.990 & 1.000 & 0.080 \\
+IL13RA2 & 0.520 & 0.513 & 0.274 & 0.970 & 1.000 & 0.180 \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+\textbf{Main finding:} None of the 20 candidate genes exceeded the 95th percentile of their respective null distributions. Even selection frequencies of 0.90–1.00 were achievable under randomly permuted labels in many null iterations. The 50\% selection-frequency threshold therefore does not provide per-family error-rate control above chance level under conditions of correlated features and modest sample size (n = 88). The six-gene set is more accurately described as an L1-prioritized module rather than a stability-selected signature in the Meinshausen-Bühlmann (2010) sense.
+
+---
+
+\subsection*{Supplementary Table S9. Benchmark against the Poole et al. 15-gene nasal T2 score.}
+
+\textit{Data files: \texttt{results/tables/R12\_TMS\_vs\_Poole\_correlations.csv}, \texttt{results/tables/R12\_head\_to\_head\_effect\_sizes.csv}, and \texttt{results/tables/R12\_TMS\_residual\_on\_Poole.csv}}
+
+TMS shared two genes with the Poole et al. 15-gene nasal T2 score (\textbf{CST1} and \textbf{IL13RA2}) and no genes with the classical Woodruff three-gene score. TMS and Poole scores were moderately to strongly correlated across cohorts (Spearman $\rho$ = 0.438 to 0.768), with the strongest correlation in the nasal GSE152004 cohort.
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+Cohort & Contrast & TMS $\delta$ & Poole $\delta$ & TMS residual on Poole $\delta$ & Residual p \\
+\midrule
+GSE43696 & severe vs mild/moderate & 0.362 & $-$0.043 & 0.459 & 2.4e-04 \\
+GSE63142 & severe vs mild/moderate & 0.341 & $-$0.125 & 0.524 & 4.0e-07 \\
+GSE76226 & severe vs mild/moderate & 0.036 & $-$0.108 & 0.092 & 0.452 \\
+GSE41861 & severe vs mild/moderate & 0.284 & $-$0.027 & 0.405 & 0.038 \\
+GSE4302 & asthma vs control & 0.265 & 0.606 & $-$0.019 & 0.884 \\
+GSE152004 & asthma vs control & 0.178 & 0.195 & 0.079 & 0.081 \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+The Poole score was stronger for general asthma-versus-control discrimination in several cohorts, whereas TMS retained residual severity-associated information beyond Poole in GSE43696 and GSE63142. The GSE41861 residual severity signal should be interpreted cautiously because the severe-asthma group was small (n = 10) and the TMS signature was incomplete.
+
+---
+
+\subsection*{Supplementary Table S10. L1 regularization sensitivity across C values.}
+
+\textit{Data files: \texttt{results/tables/R15\_l1\_C\_sensitivity\_summary.csv} and \texttt{results/tables/R15\_l1\_C\_sensitivity\_selection\_frequencies.csv}}
+
+The full L1 selection procedure was repeated in GSE43696 across C $\in$ \{0.1, 0.25, 0.5, 1.0, 2.0\} using the same 200 stratified splits. Larger C values apply weaker L1 shrinkage.
+
+\begin{center}
+\small
+\begin{longtable}{p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth} p{0.18\linewidth}}
+\toprule
+C & Upregulated genes with frequency $\geq$0.50 & n TMS genes $\geq$0.50 & n TMS genes $\geq$0.70 & Interpretation \\
+\midrule
+0.1 & None & 0 & 0 & Strong shrinkage eliminates the upregulated module \\
+0.25 & DUOX1; BPIFB1 & 2 & 1 & Only the strongest two TMS genes remain \\
+0.5 & BPIFB1; DUOX1; CEACAM6; CST1; NOS2 & 5 & 3 & Approximate original setting; IL13RA2 remains weak \\
+1.0 & BPIFB1; DUOX1; CEACAM6; NOS2; CST1; DUOX2; IL13RA2 & 6 & 5 & All TMS genes retained, but additional genes enter \\
+2.0 & DUOX1; BPIFB1; CST1; NOS2; CEACAM6; DUOX2; IL13RA2; MUC5AC; MUC4; CEACAM5; MUC1 & 6 & 6 & Weak shrinkage produces a broader, less sparse module \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{center}
+
+This sensitivity analysis indicates that the final six-gene TMS is not uniquely determined by the data. It is best interpreted as a biologically prioritized, L1-refined module rather than as a stable sparse signature.
+\end{document}

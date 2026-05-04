@@ -1,0 +1,85 @@
+chosen_celltype,median_expression,gene_symbol
+Basal,0.0,DUOX1
+Ciliated,2.2304733,DUOX1
+Club,0.0,DUOX1
+Cycling basal,0.0,DUOX1
+Deuterosomal,0.0,DUOX1
+Early ciliated,0.0,DUOX1
+Goblet,0.0,DUOX1
+Hillock,0.0,DUOX1
+Ionocyte,0.0,DUOX1
+Mucous-ciliated,0.0,DUOX1
+Serous,0.0,DUOX1
+Suprabasal,0.0,DUOX1
+quiesBasal,0.0,DUOX1
+quiesGoblet,0.0,DUOX1
+Basal,0.0,BPIFB1
+Ciliated,1.9321853,BPIFB1
+Club,4.9381294,BPIFB1
+Cycling basal,0.0,BPIFB1
+Deuterosomal,5.411533,BPIFB1
+Early ciliated,0.0,BPIFB1
+Goblet,7.056619,BPIFB1
+Hillock,0.0,BPIFB1
+Ionocyte,0.0,BPIFB1
+Mucous-ciliated,6.116633,BPIFB1
+Serous,6.5568047,BPIFB1
+Suprabasal,0.0,BPIFB1
+quiesBasal,0.0,BPIFB1
+quiesGoblet,6.4986672,BPIFB1
+Basal,0.0,CEACAM6
+Ciliated,0.0,CEACAM6
+Club,3.4936159,CEACAM6
+Cycling basal,0.0,CEACAM6
+Deuterosomal,0.0,CEACAM6
+Early ciliated,0.0,CEACAM6
+Goblet,2.7951467,CEACAM6
+Hillock,3.28433,CEACAM6
+Ionocyte,0.0,CEACAM6
+Mucous-ciliated,0.0,CEACAM6
+Serous,0.0,CEACAM6
+Suprabasal,0.0,CEACAM6
+quiesBasal,0.0,CEACAM6
+quiesGoblet,0.0,CEACAM6
+Basal,0.0,CST1
+Ciliated,0.0,CST1
+Club,0.0,CST1
+Cycling basal,0.0,CST1
+Deuterosomal,0.0,CST1
+Early ciliated,0.0,CST1
+Goblet,0.0,CST1
+Hillock,0.0,CST1
+Ionocyte,0.0,CST1
+Mucous-ciliated,0.0,CST1
+Serous,0.0,CST1
+Suprabasal,0.0,CST1
+quiesBasal,0.0,CST1
+quiesGoblet,0.0,CST1
+Basal,0.0,NOS2
+Ciliated,0.0,NOS2
+Club,0.0,NOS2
+Cycling basal,0.0,NOS2
+Deuterosomal,0.0,NOS2
+Early ciliated,0.0,NOS2
+Goblet,0.0,NOS2
+Hillock,0.0,NOS2
+Ionocyte,0.0,NOS2
+Mucous-ciliated,0.0,NOS2
+Serous,0.0,NOS2
+Suprabasal,1.7509533,NOS2
+quiesBasal,0.0,NOS2
+quiesGoblet,0.0,NOS2
+Basal,0.0,IL13RA2
+Ciliated,0.0,IL13RA2
+Club,0.0,IL13RA2
+Cycling basal,0.0,IL13RA2
+Deuterosomal,0.0,IL13RA2
+Early ciliated,0.0,IL13RA2
+Goblet,0.0,IL13RA2
+Hillock,0.0,IL13RA2
+Ionocyte,0.0,IL13RA2
+Mucous-ciliated,0.0,IL13RA2
+Serous,0.0,IL13RA2
+Suprabasal,0.0,IL13RA2
+quiesBasal,0.0,IL13RA2
+quiesGoblet,0.0,IL13RA2

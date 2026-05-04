@@ -1,0 +1,17 @@
+variant,dataset,n_genes,comparison,n_a,n_b,delta_median,p_value
+up_only_selected,GSE43696,7,severe_asthma vs mild_moderate_asthma,38,50,0.31855394531138387,0.0027468320987480157
+up_only_selected,GSE63142,7,severe_asthma vs mild_moderate_asthma,56,72,0.26160446033668855,0.00017758402673344177
+up_only_selected,GSE76226,6,severe_asthma vs mild_moderate_asthma,63,36,0.11103353798434958,0.4131761509873124
+up_only_selected,GSE67472,7,type2_high vs type2_low,40,22,0.38798697740726673,9.37970787587963e-05
+top_up_selected,GSE43696,6,severe_asthma vs mild_moderate_asthma,38,50,0.47609708528617006,0.0038079591072188884
+top_up_selected,GSE63142,6,severe_asthma vs mild_moderate_asthma,56,72,0.2732094897813723,0.0009757277197229797
+top_up_selected,GSE76226,5,severe_asthma vs mild_moderate_asthma,63,36,0.02404545748992704,0.7683039301909234
+top_up_selected,GSE67472,6,type2_high vs type2_low,40,22,0.5488535898817691,4.274321951876405e-06
+curated_type2_mucus,GSE43696,12,severe_asthma vs mild_moderate_asthma,38,50,0.048969106866019615,0.7140335020277873
+curated_type2_mucus,GSE63142,12,severe_asthma vs mild_moderate_asthma,56,72,-0.012771763487187754,0.9559493215400818
+curated_type2_mucus,GSE76226,12,severe_asthma vs mild_moderate_asthma,63,36,0.015666169800258783,0.7906255167496375
+curated_type2_mucus,GSE67472,11,type2_high vs type2_low,40,22,0.8647013402267367,8.130269632210438e-10
+mucus_goblet,GSE43696,9,severe_asthma vs mild_moderate_asthma,38,50,0.19515833034895752,0.48706737306671943
+mucus_goblet,GSE63142,9,severe_asthma vs mild_moderate_asthma,56,72,0.139854664305316,0.579048037495574
+mucus_goblet,GSE76226,9,severe_asthma vs mild_moderate_asthma,63,36,0.02197667807494528,0.7794419889534184
+mucus_goblet,GSE67472,8,type2_high vs type2_low,40,22,0.37059567460651965,6.901307012941711e-05

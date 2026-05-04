@@ -1,0 +1,8 @@
+accession,n_strict_genes,n_available,strict_signature_completeness,available_genes,missing_genes,dataset_role
+GSE43696,3,3,1.0,DUOX1;BPIFB1;CEACAM6,,discovery
+GSE63142,3,3,1.0,DUOX1;BPIFB1;CEACAM6,,main_external_validation
+GSE76226,3,2,0.6666666666666666,DUOX1;CEACAM6,BPIFB1,ubio_pred_validation
+GSE4302,3,3,1.0,DUOX1;BPIFB1;CEACAM6,,type2_concordance_validation
+GSE67472,3,3,1.0,DUOX1;BPIFB1;CEACAM6,,type2_concordance_validation
+GSE41861,3,3,1.0,DUOX1;BPIFB1;CEACAM6,,upper_lower_airway_type2_validation
+GSE152004,3,3,1.0,DUOX1;BPIFB1;CEACAM6,,large_nasal_epithelial_validation

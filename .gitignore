@@ -1,0 +1,32 @@
+# Raw and processed data (large files — download via GEO accession numbers)
+data_raw/
+data_processed/
+
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+texput.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+logs/
+
+# Draft/working files not needed for reproducibility
+manuscript/
+p1.md
+p2.md
+PAPER_PLAN.md
+review-stage/
+convert_iip.py
+
+# OS
+.DS_Store
